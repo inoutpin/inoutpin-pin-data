@@ -1,0 +1,425 @@
+board,gpio,label,code,input,output,pullup,pwm,interrupt,adc,dac,touch,reserved,strapping,boot_activity_reported,boot_pull_after_reset,notes
+esp32-devkit-v1,0,GPIO0,0,true,true,true,true,true,ADC2_CH1,,T1,,true,true,up,[caution] Strapping pin (default pull-up): LOW at reset enters download mode. Usually wired to the BOOT button. Some pinout tables report a signal on this pin at boot; Espressif does not document it. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkit-v1,1,TX0 / GPIO1,1,true,true,true,true,true,,,,,false,true,up,"[avoid] UART0 TX: used for flashing and serial logs. Prints boot messages: it is the UART0 TX pin, so it idles HIGH."
+esp32-devkit-v1,2,GPIO2,2,true,true,true,true,true,ADC2_CH2,,T2,,true,false,down,[caution] Strapping pin (default pull-down): must be LOW or floating for download mode. Drives the on-board LED on most dev boards. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkit-v1,3,RX0 / GPIO3,3,true,true,true,true,true,,,,,false,true,up,[avoid] UART0 RX: used for flashing and serial input. Internal pull-up after reset.
+esp32-devkit-v1,4,GPIO4,4,true,true,true,true,true,ADC2_CH0,,T0,,false,false,down,[info] Internal pull-down after reset (datasheet): an active-LOW relay module may read it as LOW. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkit-v1,5,GPIO5,5,true,true,true,true,true,,,,,true,true,up,"[caution] Strapping pin (default pull-up, SDIO slave timing). Some pinout tables report a signal at boot; Espressif does not document it. Default VSPI chip-select."
+esp32-devkit-v1,6,GPIO6,6,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkit-v1,7,GPIO7,7,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkit-v1,8,GPIO8,8,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkit-v1,9,GPIO9,9,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkit-v1,10,GPIO10,10,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkit-v1,11,GPIO11,11,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkit-v1,12,GPIO12,12,true,true,true,true,true,ADC2_CH5,,T5,,true,false,down,"[avoid] Strapping pin (MTDI, default pull-down) selects the flash voltage: HIGH at reset selects 1.8V. On modules with 3.3V flash the ESP32 can then fail to boot and loop. Also a JTAG pin. | [info] ADC2 channels cannot be read while Wi-Fi is active."
+esp32-devkit-v1,13,GPIO13,13,true,true,true,true,true,ADC2_CH4,,T4,,false,false,down,[info] Internal pull-down after reset (datasheet): an active-LOW relay module may read it as LOW. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkit-v1,14,GPIO14,14,true,true,true,true,true,ADC2_CH6,,T6,,false,true,up,[caution] Some pinout tables report a signal on this pin at boot; Espressif does not document it. Keep relays and motors off it as a precaution. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkit-v1,15,GPIO15,15,true,true,true,true,true,ADC2_CH3,,T3,,true,true,up,"[caution] Strapping pin (MTDO, default pull-up): LOW at boot silences the boot log. Some pinout tables report a signal at boot; Espressif does not document it. | [info] ADC2 channels cannot be read while Wi-Fi is active."
+esp32-devkit-v1,16,GPIO16,16,true,true,true,true,true,,,,,false,false,,[info] Default UART2 RX. Used by PSRAM on ESP32-WROVER modules (not free there).
+esp32-devkit-v1,17,GPIO17,17,true,true,true,true,true,,,,,false,false,,[info] Default UART2 TX. Used by PSRAM on ESP32-WROVER modules (not free there).
+esp32-devkit-v1,18,GPIO18,18,true,true,true,true,true,,,,,false,false,,[info] Default VSPI SCK.
+esp32-devkit-v1,19,GPIO19,19,true,true,true,true,true,,,,,false,false,,[info] Default VSPI MISO.
+esp32-devkit-v1,21,GPIO21,21,true,true,true,true,true,,,,,false,false,,[info] Default I2C SDA.
+esp32-devkit-v1,22,GPIO22,22,true,true,true,true,true,,,,,false,false,,[info] Default I2C SCL.
+esp32-devkit-v1,23,GPIO23,23,true,true,true,true,true,,,,,false,false,,[info] Default VSPI MOSI.
+esp32-devkit-v1,25,GPIO25,25,true,true,true,true,true,ADC2_CH8,DAC1,,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkit-v1,26,GPIO26,26,true,true,true,true,true,ADC2_CH9,DAC2,,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkit-v1,27,GPIO27,27,true,true,true,true,true,ADC2_CH7,,T7,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkit-v1,32,GPIO32,32,true,true,true,true,true,ADC1_CH4,,T9,,false,false,,
+esp32-devkit-v1,33,GPIO33,33,true,true,true,true,true,ADC1_CH5,,T8,,false,false,,
+esp32-devkit-v1,34,GPIO34,34,true,false,false,false,true,ADC1_CH6,,,,false,false,,[info] Input only. No internal pull-up/pull-down.
+esp32-devkit-v1,35,GPIO35,35,true,false,false,false,true,ADC1_CH7,,,,false,false,,[info] Input only. No internal pull-up/pull-down.
+esp32-devkit-v1,36,VP / GPIO36,36,true,false,false,false,true,ADC1_CH0,,,,false,false,,[info] Input only (sensor VP). No internal pull-up/pull-down. Avoid interrupts on this pin when using ADC or Wi-Fi/BT with sleep.
+esp32-devkit-v1,39,VN / GPIO39,39,true,false,false,false,true,ADC1_CH3,,,,false,false,,[info] Input only (sensor VN). No internal pull-up/pull-down. Avoid interrupts on this pin when using ADC or Wi-Fi/BT with sleep.
+esp32-devkitc-v4,0,GPIO0,0,true,true,true,true,true,ADC2_CH1,,T1,,true,true,up,[caution] Strapping pin (default pull-up): LOW at reset enters download mode. Wired to the BOOT button. Some pinout tables report a signal on this pin at boot; Espressif does not document it. | [info] Early V4 boards with capacitor C15 fitted can boot into download mode: Espressif's fix is to remove C15. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkitc-v4,1,TX0 / GPIO1,1,true,true,true,true,true,,,,,false,true,up,"[avoid] UART0 TX: used for flashing and serial logs. Prints boot messages: it is the UART0 TX pin, so it idles HIGH."
+esp32-devkitc-v4,2,GPIO2,2,true,true,true,true,true,ADC2_CH2,,T2,,true,false,down,[caution] Strapping pin (default pull-down): must be LOW or floating for download mode. The DevKitC V4 has no user LED on this pin. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkitc-v4,3,RX0 / GPIO3,3,true,true,true,true,true,,,,,false,true,up,[avoid] UART0 RX: used for flashing and serial input. Internal pull-up after reset.
+esp32-devkitc-v4,4,GPIO4,4,true,true,true,true,true,ADC2_CH0,,T0,,false,false,down,[info] Internal pull-down after reset (datasheet): an active-LOW relay module may read it as LOW. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkitc-v4,5,GPIO5,5,true,true,true,true,true,,,,,true,true,up,"[caution] Strapping pin (default pull-up, SDIO slave timing). Some pinout tables report a signal at boot; Espressif does not document it. Default VSPI chip-select."
+esp32-devkitc-v4,6,GPIO6,6,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkitc-v4,7,GPIO7,7,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkitc-v4,8,GPIO8,8,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkitc-v4,9,GPIO9,9,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkitc-v4,10,GPIO10,10,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkitc-v4,11,GPIO11,11,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-devkitc-v4,12,GPIO12,12,true,true,true,true,true,ADC2_CH5,,T5,,true,false,down,"[avoid] Strapping pin (MTDI, default pull-down) selects the flash voltage: HIGH at reset selects 1.8V. On modules with 3.3V flash the ESP32 can then fail to boot and loop. Also a JTAG pin. | [info] ADC2 channels cannot be read while Wi-Fi is active."
+esp32-devkitc-v4,13,GPIO13,13,true,true,true,true,true,ADC2_CH4,,T4,,false,false,down,[info] Internal pull-down after reset (datasheet): an active-LOW relay module may read it as LOW. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkitc-v4,14,GPIO14,14,true,true,true,true,true,ADC2_CH6,,T6,,false,true,up,[caution] Some pinout tables report a signal on this pin at boot; Espressif does not document it. Keep relays and motors off it as a precaution. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkitc-v4,15,GPIO15,15,true,true,true,true,true,ADC2_CH3,,T3,,true,true,up,"[caution] Strapping pin (MTDO, default pull-up): LOW at boot silences the boot log. Some pinout tables report a signal at boot; Espressif does not document it. | [info] ADC2 channels cannot be read while Wi-Fi is active."
+esp32-devkitc-v4,16,GPIO16,16,true,true,true,true,true,,,,,false,false,,[info] Default UART2 RX. Used by PSRAM on ESP32-WROVER modules (not free there).
+esp32-devkitc-v4,17,GPIO17,17,true,true,true,true,true,,,,,false,false,,[info] Default UART2 TX. Used by PSRAM on ESP32-WROVER modules (not free there).
+esp32-devkitc-v4,18,GPIO18,18,true,true,true,true,true,,,,,false,false,,[info] Default VSPI SCK.
+esp32-devkitc-v4,19,GPIO19,19,true,true,true,true,true,,,,,false,false,,[info] Default VSPI MISO.
+esp32-devkitc-v4,21,GPIO21,21,true,true,true,true,true,,,,,false,false,,[info] Default I2C SDA.
+esp32-devkitc-v4,22,GPIO22,22,true,true,true,true,true,,,,,false,false,,[info] Default I2C SCL.
+esp32-devkitc-v4,23,GPIO23,23,true,true,true,true,true,,,,,false,false,,[info] Default VSPI MOSI.
+esp32-devkitc-v4,25,GPIO25,25,true,true,true,true,true,ADC2_CH8,DAC1,,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkitc-v4,26,GPIO26,26,true,true,true,true,true,ADC2_CH9,DAC2,,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkitc-v4,27,GPIO27,27,true,true,true,true,true,ADC2_CH7,,T7,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-devkitc-v4,32,GPIO32,32,true,true,true,true,true,ADC1_CH4,,T9,,false,false,,
+esp32-devkitc-v4,33,GPIO33,33,true,true,true,true,true,ADC1_CH5,,T8,,false,false,,
+esp32-devkitc-v4,34,GPIO34,34,true,false,false,false,true,ADC1_CH6,,,,false,false,,[info] Input only. No internal pull-up/pull-down.
+esp32-devkitc-v4,35,GPIO35,35,true,false,false,false,true,ADC1_CH7,,,,false,false,,[info] Input only. No internal pull-up/pull-down.
+esp32-devkitc-v4,36,VP / GPIO36,36,true,false,false,false,true,ADC1_CH0,,,,false,false,,[info] Input only (sensor VP). No internal pull-up/pull-down. Avoid interrupts on this pin when using ADC or Wi-Fi/BT with sleep.
+esp32-devkitc-v4,39,VN / GPIO39,39,true,false,false,false,true,ADC1_CH3,,,,false,false,,[info] Input only (sensor VN). No internal pull-up/pull-down. Avoid interrupts on this pin when using ADC or Wi-Fi/BT with sleep.
+esp32-wrover-devkit,0,GPIO0,0,true,true,true,true,true,ADC2_CH1,,T1,,true,true,up,[caution] Strapping pin (default pull-up): LOW at reset enters download mode. Wired to the BOOT button. Some pinout tables report a signal on this pin at boot; Espressif does not document it. | [info] Early V4 boards with capacitor C15 fitted can boot into download mode: Espressif's fix is to remove C15. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-wrover-devkit,1,TX0 / GPIO1,1,true,true,true,true,true,,,,,false,true,up,"[avoid] UART0 TX: used for flashing and serial logs. Prints boot messages: it is the UART0 TX pin, so it idles HIGH."
+esp32-wrover-devkit,2,GPIO2,2,true,true,true,true,true,ADC2_CH2,,T2,,true,false,down,[caution] Strapping pin (default pull-down): must be LOW or floating for download mode. The DevKitC V4 has no user LED on this pin. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-wrover-devkit,3,RX0 / GPIO3,3,true,true,true,true,true,,,,,false,true,up,[avoid] UART0 RX: used for flashing and serial input. Internal pull-up after reset.
+esp32-wrover-devkit,4,GPIO4,4,true,true,true,true,true,ADC2_CH0,,T0,,false,false,down,[info] Internal pull-down after reset (datasheet): an active-LOW relay module may read it as LOW. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-wrover-devkit,5,GPIO5,5,true,true,true,true,true,,,,,true,true,up,"[caution] Strapping pin (default pull-up, SDIO slave timing). Some pinout tables report a signal at boot; Espressif does not document it. Default VSPI chip-select."
+esp32-wrover-devkit,6,GPIO6,6,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-wrover-devkit,7,GPIO7,7,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-wrover-devkit,8,GPIO8,8,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-wrover-devkit,9,GPIO9,9,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-wrover-devkit,10,GPIO10,10,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-wrover-devkit,11,GPIO11,11,false,false,false,false,false,,,,Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.,false,false,,
+esp32-wrover-devkit,12,GPIO12,12,true,true,true,true,true,ADC2_CH5,,T5,,true,false,down,"[avoid] Strapping pin (MTDI, default pull-down) selects the flash voltage: HIGH at reset selects 1.8V. On modules with 3.3V flash the ESP32 can then fail to boot and loop. Also a JTAG pin. | [info] ADC2 channels cannot be read while Wi-Fi is active."
+esp32-wrover-devkit,13,GPIO13,13,true,true,true,true,true,ADC2_CH4,,T4,,false,false,down,[info] Internal pull-down after reset (datasheet): an active-LOW relay module may read it as LOW. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-wrover-devkit,14,GPIO14,14,true,true,true,true,true,ADC2_CH6,,T6,,false,true,up,[caution] Some pinout tables report a signal on this pin at boot; Espressif does not document it. Keep relays and motors off it as a precaution. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-wrover-devkit,15,GPIO15,15,true,true,true,true,true,ADC2_CH3,,T3,,true,true,up,"[caution] Strapping pin (MTDO, default pull-up): LOW at boot silences the boot log. Some pinout tables report a signal at boot; Espressif does not document it. | [info] ADC2 channels cannot be read while Wi-Fi is active."
+esp32-wrover-devkit,16,GPIO16,16,false,false,false,false,false,,,,Reserved on WROVER boards (PSRAM). Not available.,false,false,,
+esp32-wrover-devkit,17,GPIO17,17,false,false,false,false,false,,,,Reserved on WROVER boards (PSRAM). Not available.,false,false,,
+esp32-wrover-devkit,18,GPIO18,18,true,true,true,true,true,,,,,false,false,,[info] Default VSPI SCK.
+esp32-wrover-devkit,19,GPIO19,19,true,true,true,true,true,,,,,false,false,,[info] Default VSPI MISO.
+esp32-wrover-devkit,21,GPIO21,21,true,true,true,true,true,,,,,false,false,,[info] Default I2C SDA.
+esp32-wrover-devkit,22,GPIO22,22,true,true,true,true,true,,,,,false,false,,[info] Default I2C SCL.
+esp32-wrover-devkit,23,GPIO23,23,true,true,true,true,true,,,,,false,false,,[info] Default VSPI MOSI.
+esp32-wrover-devkit,25,GPIO25,25,true,true,true,true,true,ADC2_CH8,DAC1,,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-wrover-devkit,26,GPIO26,26,true,true,true,true,true,ADC2_CH9,DAC2,,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-wrover-devkit,27,GPIO27,27,true,true,true,true,true,ADC2_CH7,,T7,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-wrover-devkit,32,GPIO32,32,true,true,true,true,true,ADC1_CH4,,T9,,false,false,,
+esp32-wrover-devkit,33,GPIO33,33,true,true,true,true,true,ADC1_CH5,,T8,,false,false,,
+esp32-wrover-devkit,34,GPIO34,34,true,false,false,false,true,ADC1_CH6,,,,false,false,,[info] Input only. No internal pull-up/pull-down.
+esp32-wrover-devkit,35,GPIO35,35,true,false,false,false,true,ADC1_CH7,,,,false,false,,[info] Input only. No internal pull-up/pull-down.
+esp32-wrover-devkit,36,VP / GPIO36,36,true,false,false,false,true,ADC1_CH0,,,,false,false,,[info] Input only (sensor VP). No internal pull-up/pull-down. Avoid interrupts on this pin when using ADC or Wi-Fi/BT with sleep.
+esp32-wrover-devkit,39,VN / GPIO39,39,true,false,false,false,true,ADC1_CH3,,,,false,false,,[info] Input only (sensor VN). No internal pull-up/pull-down. Avoid interrupts on this pin when using ADC or Wi-Fi/BT with sleep.
+esp32-cam,0,GPIO0,0,false,false,false,false,false,,,,Camera XCLK (also the boot-mode strapping pin).,false,false,,
+esp32-cam,5,GPIO5,5,false,false,false,false,false,,,,Camera data pin Y2.,false,false,,
+esp32-cam,16,GPIO16,16,false,false,false,false,false,,,,Wired to the PSRAM chip select. Usable only if PSRAM is disabled in the sketch.,false,false,,
+esp32-cam,18,GPIO18,18,false,false,false,false,false,,,,Camera data pin Y3.,false,false,,
+esp32-cam,19,GPIO19,19,false,false,false,false,false,,,,Camera data pin Y4.,false,false,,
+esp32-cam,21,GPIO21,21,false,false,false,false,false,,,,Camera data pin Y5.,false,false,,
+esp32-cam,22,GPIO22,22,false,false,false,false,false,,,,Camera PCLK.,false,false,,
+esp32-cam,23,GPIO23,23,false,false,false,false,false,,,,Camera HREF.,false,false,,
+esp32-cam,25,GPIO25,25,false,false,false,false,false,,,,Camera VSYNC.,false,false,,
+esp32-cam,26,GPIO26,26,false,false,false,false,false,,,,Camera SIOD (I2C SDA).,false,false,,
+esp32-cam,27,GPIO27,27,false,false,false,false,false,,,,Camera SIOC (I2C SCL).,false,false,,
+esp32-cam,32,GPIO32,32,false,false,false,false,false,,,,Camera power-down (PWDN).,false,false,,
+esp32-cam,34,GPIO34,34,false,false,false,false,false,,,,Camera data pin Y8.,false,false,,
+esp32-cam,35,GPIO35,35,false,false,false,false,false,,,,Camera data pin Y9.,false,false,,
+esp32-cam,36,GPIO36,36,false,false,false,false,false,,,,Camera data pin Y6.,false,false,,
+esp32-cam,39,GPIO39,39,false,false,false,false,false,,,,Camera data pin Y7.,false,false,,
+esp32-cam,1,U0T / GPIO1,1,true,true,true,true,true,,,,,false,true,up,[avoid] UART0 TX (programming and serial monitor). Usable as a plain output only if you give up Serial.
+esp32-cam,3,U0R / GPIO3,3,true,true,true,true,true,,,,,false,true,up,[avoid] UART0 RX (programming and serial monitor).
+esp32-cam,2,GPIO2,2,true,true,true,true,true,ADC2_CH2,,T2,,true,false,down,[caution] Strapping pin; also used by the SD card (DATA0). Keep it floating or LOW at boot. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-cam,4,GPIO4,4,true,true,true,true,true,ADC2_CH0,,T0,,false,false,down,[caution] Drives the bright white flash LED and is the SD card DATA1 line. A load on this pin lights the LED. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-cam,12,GPIO12,12,true,true,true,true,true,ADC2_CH5,,T5,,true,false,down,[avoid] Strapping pin (flash voltage). If pulled HIGH at boot the board will not start. Also SD card DATA2. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-cam,13,GPIO13,13,true,true,true,true,true,ADC2_CH4,,T4,,false,false,down,[info] SD card DATA3 in 4-bit mode. Internal pull-down after reset (datasheet): an active-LOW relay module may read it as LOW. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-cam,14,GPIO14,14,true,true,true,true,true,ADC2_CH6,,T6,,false,true,up,[info] SD card CLK. Some pinout tables report a signal at boot; Espressif does not document it. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-cam,15,GPIO15,15,true,true,true,true,true,ADC2_CH3,,T3,,true,true,up,[caution] Strapping pin; SD card CMD. Some pinout tables report a signal at boot; Espressif does not document it. | [info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-cam,33,GPIO33 (red LED),33,true,true,true,true,true,,,,,false,false,,[info] Drives the small red on-board LED (active LOW).
+esp32-s3-devkitc-1,0,GPIO0,0,true,true,true,true,true,,,,,true,false,,"[caution] Strapping pin (default pull-up, BOOT button). LOW at reset enters download mode."
+esp32-s3-devkitc-1,1,GPIO1,1,true,true,true,true,true,ADC1_CH0,,T1,,false,false,,
+esp32-s3-devkitc-1,2,GPIO2,2,true,true,true,true,true,ADC1_CH1,,T2,,false,false,,
+esp32-s3-devkitc-1,3,GPIO3,3,true,true,true,true,true,ADC1_CH2,,T3,,true,false,,"[caution] Strapping pin (floating by default, selects the JTAG signal source). Leave floating at boot."
+esp32-s3-devkitc-1,4,GPIO4,4,true,true,true,true,true,ADC1_CH3,,T4,,false,false,,
+esp32-s3-devkitc-1,5,GPIO5,5,true,true,true,true,true,ADC1_CH4,,T5,,false,false,,
+esp32-s3-devkitc-1,6,GPIO6,6,true,true,true,true,true,ADC1_CH5,,T6,,false,false,,
+esp32-s3-devkitc-1,7,GPIO7,7,true,true,true,true,true,ADC1_CH6,,T7,,false,false,,
+esp32-s3-devkitc-1,8,GPIO8,8,true,true,true,true,true,ADC1_CH7,,T8,,false,false,,[info] Default I2C SDA.
+esp32-s3-devkitc-1,9,GPIO9,9,true,true,true,true,true,ADC1_CH8,,T9,,false,false,,[info] Default I2C SCL.
+esp32-s3-devkitc-1,10,GPIO10,10,true,true,true,true,true,ADC1_CH9,,T10,,false,false,,[info] Default SPI SS.
+esp32-s3-devkitc-1,11,GPIO11,11,true,true,true,true,true,ADC2_CH0,,T11,,false,false,,[info] Default SPI MOSI. ADC2 is unavailable while Wi-Fi is on.
+esp32-s3-devkitc-1,12,GPIO12,12,true,true,true,true,true,ADC2_CH1,,T12,,false,false,,[info] Default SPI SCK. ADC2 is unavailable while Wi-Fi is on.
+esp32-s3-devkitc-1,13,GPIO13,13,true,true,true,true,true,ADC2_CH2,,T13,,false,false,,[info] Default SPI MISO. ADC2 is unavailable while Wi-Fi is on.
+esp32-s3-devkitc-1,14,GPIO14,14,true,true,true,true,true,ADC2_CH3,,T14,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-s3-devkitc-1,15,GPIO15,15,true,true,true,true,true,ADC2_CH4,,,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-s3-devkitc-1,16,GPIO16,16,true,true,true,true,true,ADC2_CH5,,,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-s3-devkitc-1,17,GPIO17,17,true,true,true,true,true,ADC2_CH6,,,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-s3-devkitc-1,18,GPIO18,18,true,true,true,true,true,ADC2_CH7,,,,false,false,,[info] ADC2 channels cannot be read while Wi-Fi is active.
+esp32-s3-devkitc-1,19,GPIO19,19,true,true,true,true,true,ADC2_CH8,,,,false,false,,[avoid] USB D− of the native USB port. Using it as GPIO disables USB serial/JTAG.
+esp32-s3-devkitc-1,20,GPIO20,20,true,true,true,true,true,ADC2_CH9,,,,false,false,,[avoid] USB D+ of the native USB port. Using it as GPIO disables USB serial/JTAG.
+esp32-s3-devkitc-1,21,GPIO21,21,true,true,true,true,true,,,,,false,false,,
+esp32-s3-devkitc-1,35,GPIO35,35,false,false,false,false,false,,,,Used for the internal octal SPI flash/PSRAM interface on ESP32-S3-WROOM-1 N8R8/N16R8 and WROOM-2 modules (the common devkits). Free only on quad-PSRAM or no-PSRAM variants.,false,false,,
+esp32-s3-devkitc-1,36,GPIO36,36,false,false,false,false,false,,,,Used for the internal octal SPI flash/PSRAM interface on ESP32-S3-WROOM-1 N8R8/N16R8 and WROOM-2 modules (the common devkits). Free only on quad-PSRAM or no-PSRAM variants.,false,false,,
+esp32-s3-devkitc-1,37,GPIO37,37,false,false,false,false,false,,,,Used for the internal octal SPI flash/PSRAM interface on ESP32-S3-WROOM-1 N8R8/N16R8 and WROOM-2 modules (the common devkits). Free only on quad-PSRAM or no-PSRAM variants.,false,false,,
+esp32-s3-devkitc-1,38,GPIO38,38,true,true,true,true,true,,,,,false,false,,[info] Drives the on-board RGB LED (WS2812) on DevKitC-1 v1.1; GPIO48 on v1.0.
+esp32-s3-devkitc-1,39,GPIO39,39,true,true,true,true,true,,,,,false,false,,[info] Also JTAG MTCK.
+esp32-s3-devkitc-1,40,GPIO40,40,true,true,true,true,true,,,,,false,false,,[info] Also JTAG MTDO.
+esp32-s3-devkitc-1,41,GPIO41,41,true,true,true,true,true,,,,,false,false,,[info] Also JTAG MTDI.
+esp32-s3-devkitc-1,42,GPIO42,42,true,true,true,true,true,,,,,false,false,,[info] Also JTAG MTMS.
+esp32-s3-devkitc-1,43,TX0 / GPIO43,43,true,true,true,true,true,,,,,false,false,,[avoid] UART0 TX (serial logs on the UART USB port).
+esp32-s3-devkitc-1,44,RX0 / GPIO44,44,true,true,true,true,true,,,,,false,false,,[avoid] UART0 RX (serial logs on the UART USB port).
+esp32-s3-devkitc-1,45,GPIO45,45,true,true,true,true,true,,,,,true,false,,[caution] Strapping pin (default pull-down): HIGH at reset selects 1.8V VDD_SPI. Leave floating or LOW at boot.
+esp32-s3-devkitc-1,46,GPIO46,46,true,true,true,true,true,,,,,true,false,,[caution] Strapping pin (default pull-down): boot mode with GPIO0 and ROM log printing. Must be LOW or floating for download mode.
+esp32-s3-devkitc-1,47,GPIO47,47,true,true,true,true,true,,,,,false,false,,
+esp32-s3-devkitc-1,48,GPIO48,48,true,true,true,true,true,,,,,false,false,,[info] Drives the on-board RGB LED (WS2812) on DevKitC-1 v1.0; GPIO38 on v1.1.
+seeed-xiao-esp32-s3,1,D0 / GPIO1,1,true,true,true,true,true,ADC1_CH0,,T1,,false,false,,
+seeed-xiao-esp32-s3,2,D1 / GPIO2,2,true,true,true,true,true,ADC1_CH1,,T2,,false,false,,
+seeed-xiao-esp32-s3,3,D2 / GPIO3,3,true,true,true,true,true,ADC1_CH2,,T3,,true,false,,"[caution] Strapping pin (floating by default, selects the JTAG signal source): no effect on a normal boot."
+seeed-xiao-esp32-s3,4,D3 / GPIO4,4,true,true,true,true,true,ADC1_CH3,,T4,,false,false,,
+seeed-xiao-esp32-s3,5,D4 / GPIO5,5,true,true,true,true,true,ADC1_CH4,,T5,,false,false,,[info] Default I2C SDA (D4).
+seeed-xiao-esp32-s3,6,D5 / GPIO6,6,true,true,true,true,true,ADC1_CH5,,T6,,false,false,,[info] Default I2C SCL (D5).
+seeed-xiao-esp32-s3,7,D8 / GPIO7,7,true,true,true,true,true,ADC1_CH6,,T7,,false,false,,[info] Default SPI SCK (D8). On the Sense board the microSD slot shares the SPI pins.
+seeed-xiao-esp32-s3,8,D9 / GPIO8,8,true,true,true,true,true,ADC1_CH7,,T8,,false,false,,[info] Default SPI MISO (D9). Shared with the microSD slot on the Sense board.
+seeed-xiao-esp32-s3,9,D10 / GPIO9,9,true,true,true,true,true,ADC1_CH8,,T9,,false,false,,[info] Default SPI MOSI (D10). Shared with the microSD slot on the Sense board.
+seeed-xiao-esp32-s3,43,D6 / GPIO43,43,true,true,true,true,true,,,,,false,false,,"[info] UART0 TX (D6). Free to use: USB is native, there is no USB-serial chip."
+seeed-xiao-esp32-s3,44,D7 / GPIO44,44,true,true,true,true,true,,,,,false,false,,"[info] UART0 RX (D7). Free to use: USB is native, there is no USB-serial chip."
+seeed-xiao-esp32-s3,41,MTDI / GPIO41,41,true,true,true,true,true,,,,,false,false,,[caution] Back pad (JTAG MTDI). Seeed warns it does not support ADC. On the Sense board it is the microphone data line.
+seeed-xiao-esp32-s3,42,MTMS / GPIO42,42,true,true,true,true,true,,,,,false,false,,[caution] Back pad (JTAG MTMS). Seeed warns it does not support ADC. On the Sense board it is the microphone clock.
+seeed-xiao-esp32-s3,40,MTDO / GPIO40,40,true,true,true,true,true,,,,,false,false,,[caution] JTAG pad on the back. On the Sense board it is the camera I2C data line: leave it alone there.
+seeed-xiao-esp32-s3,39,MTCK / GPIO39,39,true,true,true,true,true,,,,,false,false,,[caution] JTAG pad on the back. On the Sense board it is the camera I2C clock: leave it alone there.
+seeed-xiao-esp32-s3,0,GPIO0,0,false,false,false,false,false,,,,"BOOT button (strapping pin), not broken out on a pad.",false,false,,
+seeed-xiao-esp32-s3,21,GPIO21,21,false,false,false,false,false,,,,Drives the orange user LED (active LOW). Not broken out; on the Sense board it is also the microSD chip select.,false,false,,
+esp32-c3-devkitm-1,0,GPIO0,0,true,true,true,true,true,ADC1_CH0,,,,false,false,,
+esp32-c3-devkitm-1,1,GPIO1,1,true,true,true,true,true,ADC1_CH1,,,,false,false,,
+esp32-c3-devkitm-1,2,GPIO2,2,true,true,true,true,true,ADC1_CH2,,,,true,false,,[caution] Strapping pin (floating by default): Espressif recommends keeping it pulled HIGH because of glitches.
+esp32-c3-devkitm-1,3,GPIO3,3,true,true,true,true,true,ADC1_CH3,,,,false,false,,
+esp32-c3-devkitm-1,4,GPIO4,4,true,true,true,true,true,ADC1_CH4,,,,false,false,,[info] Default SPI SCK.
+esp32-c3-devkitm-1,5,GPIO5,5,true,true,true,true,true,ADC2_CH0,,,,false,false,,[info] ADC2 is unusable while Wi-Fi is on. Default SPI MISO.
+esp32-c3-devkitm-1,6,GPIO6,6,true,true,true,true,true,,,,,false,false,,[info] Default SPI MOSI.
+esp32-c3-devkitm-1,7,GPIO7,7,true,true,true,true,true,,,,,false,false,,[info] Default SPI SS.
+esp32-c3-devkitm-1,8,GPIO8,8,true,true,true,true,true,,,,,true,false,,[caution] Strapping pin (floating by default): must be HIGH to enter download mode and controls ROM log printing. Drives the RGB LED on DevKitM-1. Default I2C SDA in Arduino (the I2C pull-up keeps it HIGH).
+esp32-c3-devkitm-1,9,GPIO9,9,true,true,true,true,true,,,,,true,false,,"[caution] Strapping pin (weak pull-up, BOOT button): LOW at reset enters download mode. Default I2C SCL in Arduino."
+esp32-c3-devkitm-1,10,GPIO10,10,true,true,true,true,true,,,,,false,false,,
+esp32-c3-devkitm-1,11,GPIO11,11,false,false,false,false,false,,,,Used by the SPI flash (GPIO11–17). Not available.,false,false,,
+esp32-c3-devkitm-1,12,GPIO12,12,false,false,false,false,false,,,,Used by the SPI flash (GPIO11–17). Not available.,false,false,,
+esp32-c3-devkitm-1,13,GPIO13,13,false,false,false,false,false,,,,Used by the SPI flash (GPIO11–17). Not available.,false,false,,
+esp32-c3-devkitm-1,14,GPIO14,14,false,false,false,false,false,,,,Used by the SPI flash (GPIO11–17). Not available.,false,false,,
+esp32-c3-devkitm-1,15,GPIO15,15,false,false,false,false,false,,,,Used by the SPI flash (GPIO11–17). Not available.,false,false,,
+esp32-c3-devkitm-1,16,GPIO16,16,false,false,false,false,false,,,,Used by the SPI flash (GPIO11–17). Not available.,false,false,,
+esp32-c3-devkitm-1,17,GPIO17,17,false,false,false,false,false,,,,Used by the SPI flash (GPIO11–17). Not available.,false,false,,
+esp32-c3-devkitm-1,18,GPIO18,18,true,true,true,true,true,,,,,false,false,,[avoid] USB D− (native USB-serial/JTAG). Using it as GPIO disables USB serial.
+esp32-c3-devkitm-1,19,GPIO19,19,true,true,true,true,true,,,,,false,false,,[avoid] USB D+ (native USB-serial/JTAG). Using it as GPIO disables USB serial.
+esp32-c3-devkitm-1,20,RX0 / GPIO20,20,true,true,true,true,true,,,,,false,false,,[avoid] UART0 RX.
+esp32-c3-devkitm-1,21,TX0 / GPIO21,21,true,true,true,true,true,,,,,false,false,,[avoid] UART0 TX.
+esp32-c3-supermini,0,GPIO0,0,true,true,true,true,true,ADC1_CH0,,,,false,false,,
+esp32-c3-supermini,1,GPIO1,1,true,true,true,true,true,ADC1_CH1,,,,false,false,,
+esp32-c3-supermini,2,GPIO2,2,true,true,true,true,true,ADC1_CH2,,,,true,false,,"[caution] Strapping pin (boot mode, floating by default): avoid loads that pull it LOW at reset. | [info] ADC1."
+esp32-c3-supermini,3,GPIO3,3,true,true,true,true,true,ADC1_CH3,,,,false,false,,
+esp32-c3-supermini,4,GPIO4,4,true,true,true,true,true,ADC1_CH4,,,,false,false,,[info] Default SPI SCK.
+esp32-c3-supermini,5,GPIO5,5,true,true,true,true,true,ADC2_CH0,,,,false,false,,[info] ADC2 is unusable while Wi-Fi is on. Default SPI MISO.
+esp32-c3-supermini,6,GPIO6,6,true,true,true,true,true,,,,,false,false,,[info] Default SPI MOSI.
+esp32-c3-supermini,7,GPIO7,7,true,true,true,true,true,,,,,false,false,,[info] Default SPI SS.
+esp32-c3-supermini,8,GPIO8,8,true,true,true,true,true,,,,,true,false,,"[caution] Strapping pin (boot mode and ROM log printing) that also drives the blue on-board LED (active LOW). Arduino's default I2C SDA, which clashes with the LED: prefer other pins."
+esp32-c3-supermini,9,GPIO9,9,true,true,true,true,true,,,,,true,false,,[caution] Strapping pin wired to the BOOT button: LOW at reset enters download mode. Arduino's default I2C SCL: prefer other pins.
+esp32-c3-supermini,10,GPIO10,10,true,true,true,true,true,,,,,false,false,,
+esp32-c3-supermini,20,RX / GPIO20,20,true,true,true,true,true,,,,,false,false,,[info] UART0 RX (Arduino RX).
+esp32-c3-supermini,21,TX / GPIO21,21,true,true,true,true,true,,,,,false,false,,[info] UART0 TX (Arduino TX).
+seeed-xiao-esp32-c3,2,D0 / GPIO2,2,true,true,true,true,true,ADC1_CH2,,,,true,false,,[caution] Strapping pin (boot mode). Seeed lists D0 among the strapping pins that can block uploads when misused. | [info] ADC1.
+seeed-xiao-esp32-c3,3,D1 / GPIO3,3,true,true,true,true,true,ADC1_CH3,,,,false,false,,
+seeed-xiao-esp32-c3,4,D2 / GPIO4,4,true,true,true,true,true,ADC1_CH4,,,,false,false,,[info] Default SPI SCK.
+seeed-xiao-esp32-c3,5,D3 / GPIO5,5,true,true,true,true,true,ADC2_CH0,,,,false,false,,[info] ADC2: unusable while Wi-Fi is on. Seeed recommends D0 to D2 for reliable analog reads.
+seeed-xiao-esp32-c3,6,D4 / GPIO6,6,true,true,true,true,true,,,,,false,false,,[info] Default I2C SDA (D4).
+seeed-xiao-esp32-c3,7,D5 / GPIO7,7,true,true,true,true,true,,,,,false,false,,[info] Default I2C SCL (D5).
+seeed-xiao-esp32-c3,21,D6 / GPIO21,21,true,true,true,true,true,,,,,false,false,,[info] UART0 TX (D6).
+seeed-xiao-esp32-c3,20,D7 / GPIO20,20,true,true,true,true,true,,,,,false,false,,[info] UART0 RX (D7).
+seeed-xiao-esp32-c3,8,D8 / GPIO8,8,true,true,true,true,true,,,,,true,false,,[caution] Strapping pin (boot mode and ROM log printing). Default SPI SCK (D8).
+seeed-xiao-esp32-c3,9,D9 / GPIO9,9,true,true,true,true,true,,,,,true,false,,[caution] Strapping pin wired to the BOOT button: LOW at reset enters download mode. Default SPI MISO (D9).
+seeed-xiao-esp32-c3,10,D10 / GPIO10,10,true,true,true,true,true,,,,,false,false,,[info] Default SPI MOSI (D10).
+esp32-c6-devkitc-1,0,GPIO0,0,true,true,true,true,true,ADC1_CH0,,,,false,false,,
+esp32-c6-devkitc-1,1,GPIO1,1,true,true,true,true,true,ADC1_CH1,,,,false,false,,
+esp32-c6-devkitc-1,2,GPIO2,2,true,true,true,true,true,ADC1_CH2,,,,false,false,,
+esp32-c6-devkitc-1,3,GPIO3,3,true,true,true,true,true,ADC1_CH3,,,,false,false,,
+esp32-c6-devkitc-1,4,GPIO4,4,true,true,true,true,true,ADC1_CH4,,,,true,false,,"[caution] Strapping pin (MTMS, floating by default): only selects the SDIO sampling edge, no effect on normal boot."
+esp32-c6-devkitc-1,5,GPIO5,5,true,true,true,true,true,ADC1_CH5,,,,true,false,,"[caution] Strapping pin (MTDI, floating by default): only selects the SDIO sampling edge, no effect on normal boot."
+esp32-c6-devkitc-1,6,GPIO6,6,true,true,true,true,true,ADC1_CH6,,,,false,false,,[info] LP I2C SDA (low-power core).
+esp32-c6-devkitc-1,7,GPIO7,7,true,true,true,true,true,,,,,false,false,,[info] LP I2C SCL (low-power core).
+esp32-c6-devkitc-1,8,GPIO8,8,true,true,true,true,true,,,,,true,false,,[caution] Strapping pin (floating by default): must be HIGH to enter download mode; controls ROM log printing. Drives the on-board RGB LED.
+esp32-c6-devkitc-1,9,GPIO9,9,true,true,true,true,true,,,,,true,false,,"[caution] Strapping pin (weak pull-up, BOOT button): LOW at reset enters download mode."
+esp32-c6-devkitc-1,10,GPIO10,10,true,true,true,true,true,,,,,false,false,,
+esp32-c6-devkitc-1,11,GPIO11,11,true,true,true,true,true,,,,,false,false,,
+esp32-c6-devkitc-1,12,GPIO12,12,true,true,true,true,true,,,,,false,false,,[avoid] USB D− (native USB-serial/JTAG).
+esp32-c6-devkitc-1,13,GPIO13,13,true,true,true,true,true,,,,,false,false,,[avoid] USB D+ (native USB-serial/JTAG).
+esp32-c6-devkitc-1,15,GPIO15,15,true,true,true,true,true,,,,,true,false,,"[caution] Strapping pin (floating by default): selects the JTAG signal source, no effect on normal boot."
+esp32-c6-devkitc-1,16,TX0 / GPIO16,16,true,true,true,true,true,,,,,false,false,,[avoid] UART0 TX.
+esp32-c6-devkitc-1,17,RX0 / GPIO17,17,true,true,true,true,true,,,,,false,false,,[avoid] UART0 RX.
+esp32-c6-devkitc-1,18,GPIO18,18,true,true,true,true,true,,,,,false,false,,[info] Default SPI SS.
+esp32-c6-devkitc-1,19,GPIO19,19,true,true,true,true,true,,,,,false,false,,[info] Default SPI MOSI.
+esp32-c6-devkitc-1,20,GPIO20,20,true,true,true,true,true,,,,,false,false,,[info] Default SPI MISO.
+esp32-c6-devkitc-1,21,GPIO21,21,true,true,true,true,true,,,,,false,false,,[info] Default SPI SCK.
+esp32-c6-devkitc-1,22,GPIO22,22,true,true,true,true,true,,,,,false,false,,[info] Default I2C SCL in Arduino (Wire).
+esp32-c6-devkitc-1,23,GPIO23,23,true,true,true,true,true,,,,,false,false,,[info] Default I2C SDA in Arduino (Wire).
+esp32-c6-devkitc-1,24,GPIO24,24,false,false,false,false,false,,,,Used by the SPI flash (GPIO24–30). Not available.,false,false,,
+esp32-c6-devkitc-1,25,GPIO25,25,false,false,false,false,false,,,,Used by the SPI flash (GPIO24–30). Not available.,false,false,,
+esp32-c6-devkitc-1,26,GPIO26,26,false,false,false,false,false,,,,Used by the SPI flash (GPIO24–30). Not available.,false,false,,
+esp32-c6-devkitc-1,27,GPIO27,27,false,false,false,false,false,,,,Used by the SPI flash (GPIO24–30). Not available.,false,false,,
+esp32-c6-devkitc-1,28,GPIO28,28,false,false,false,false,false,,,,Used by the SPI flash (GPIO24–30). Not available.,false,false,,
+esp32-c6-devkitc-1,29,GPIO29,29,false,false,false,false,false,,,,Used by the SPI flash (GPIO24–30). Not available.,false,false,,
+esp32-c6-devkitc-1,30,GPIO30,30,false,false,false,false,false,,,,Used by the SPI flash (GPIO24–30). Not available.,false,false,,
+seeed-xiao-esp32-c6,0,D0 / GPIO0,0,true,true,true,true,true,ADC1_CH0,,,,false,false,,"[info] ADC, low-power GPIO (D0)."
+seeed-xiao-esp32-c6,1,D1 / GPIO1,1,true,true,true,true,true,ADC1_CH1,,,,false,false,,"[info] ADC, low-power GPIO (D1)."
+seeed-xiao-esp32-c6,2,D2 / GPIO2,2,true,true,true,true,true,ADC1_CH2,,,,false,false,,"[info] ADC, low-power GPIO (D2)."
+seeed-xiao-esp32-c6,21,D3 / GPIO21,21,true,true,true,true,true,,,,,false,false,,[info] Also SDIO data 1 (D3).
+seeed-xiao-esp32-c6,22,D4 / GPIO22,22,true,true,true,true,true,,,,,false,false,,[info] Default I2C SDA (D4).
+seeed-xiao-esp32-c6,23,D5 / GPIO23,23,true,true,true,true,true,,,,,false,false,,[info] Default I2C SCL (D5).
+seeed-xiao-esp32-c6,16,D6 / GPIO16,16,true,true,true,true,true,,,,,false,false,,[info] UART TX (D6).
+seeed-xiao-esp32-c6,17,D7 / GPIO17,17,true,true,true,true,true,,,,,false,false,,[info] UART RX (D7).
+seeed-xiao-esp32-c6,19,D8 / GPIO19,19,true,true,true,true,true,,,,,false,false,,[info] Default SPI SCK (D8).
+seeed-xiao-esp32-c6,20,D9 / GPIO20,20,true,true,true,true,true,,,,,false,false,,[info] Default SPI MISO (D9).
+seeed-xiao-esp32-c6,18,D10 / GPIO18,18,true,true,true,true,true,,,,,false,false,,[info] Default SPI MOSI (D10).
+seeed-xiao-esp32-c6,7,MTDO / GPIO7,7,true,true,true,true,true,,,,,false,false,,[info] LP I2C SCL (low-power core).
+seeed-xiao-esp32-c6,5,MTDI / GPIO5,5,true,true,true,true,true,ADC1_CH5,,,,true,false,,"[caution] Strapping pin (MTDI, floating by default): only selects the SDIO sampling edge, no effect on normal boot."
+seeed-xiao-esp32-c6,6,MTCK / GPIO6,6,true,true,true,true,true,ADC1_CH6,,,,false,false,,[info] LP I2C SDA (low-power core).
+seeed-xiao-esp32-c6,4,MTMS / GPIO4,4,true,true,true,true,true,ADC1_CH4,,,,true,false,,"[caution] Strapping pin (MTMS, floating by default): only selects the SDIO sampling edge, no effect on normal boot."
+seeed-xiao-esp32-c6,3,GPIO3,3,false,false,false,false,false,,,,RF switch power. Must be driven LOW to enable the antenna switch (the built-in ceramic antenna is selected by default).,false,false,,
+seeed-xiao-esp32-c6,14,GPIO14,14,false,false,false,false,false,,,,"RF switch port select: LOW = built-in ceramic antenna, HIGH = external U.FL antenna.",false,false,,
+seeed-xiao-esp32-c6,15,GPIO15,15,false,false,false,false,false,,,,Drives the orange user LED (active LOW). Not broken out.,false,false,,
+seeed-xiao-esp32-c6,9,GPIO9,9,false,false,false,false,false,,,,"BOOT button (strapping pin), not broken out on a pad.",false,false,,
+esp8266-nodemcu,16,D0 / GPIO16,16,true,true,false,true,false,,,,,false,true,,"[caution] No interrupts and no internal pull-up (only INPUT_PULLDOWN_16). The Arduino core supports software PWM on it, but the planner keeps it for simple digital signals. Used to wake from deep sleep (wire to RST)."
+esp8266-nodemcu,5,D1 / GPIO5,5,true,true,true,true,true,,,,,false,false,,[info] Default I2C SCL.
+esp8266-nodemcu,4,D2 / GPIO4,4,true,true,true,true,true,,,,,false,false,,[info] Default I2C SDA.
+esp8266-nodemcu,0,D3 / GPIO0,0,true,true,true,true,true,,,,,true,false,,"[caution] Boot mode pin: must be HIGH at boot, LOW enters flash mode. Connected to the FLASH button and a pull-up."
+esp8266-nodemcu,2,D4 / GPIO2,2,true,true,true,true,true,,,,,true,true,,[caution] Must be HIGH or unconnected at boot (internal weak pull-up). Drives the on-board LED (active LOW). Also UART1 TX: in serial bootloader mode the boot ROM outputs the UART TX signal here.
+esp8266-nodemcu,14,D5 / GPIO14,14,true,true,true,true,true,,,,,false,false,,[info] Hardware SPI SCK.
+esp8266-nodemcu,12,D6 / GPIO12,12,true,true,true,true,true,,,,,false,false,,[info] Hardware SPI MISO.
+esp8266-nodemcu,13,D7 / GPIO13,13,true,true,true,true,true,,,,,false,false,,[info] Hardware SPI MOSI. Also UART0 CTS after Serial.swap().
+esp8266-nodemcu,15,D8 / GPIO15,15,true,true,true,true,true,,,,,true,false,,[caution] Must be LOW at boot (most dev boards have an on-board pull-down). A connected device that pulls it HIGH prevents boot. Hardware SPI CS.
+esp8266-nodemcu,3,RX / GPIO3,3,true,true,true,true,true,,,,,false,true,,[avoid] UART0 RX (programming and serial monitor).
+esp8266-nodemcu,1,TX / GPIO1,1,true,true,true,true,true,,,,,false,true,,[avoid] UART0 TX (programming and serial monitor). Outputs boot messages.
+esp8266-nodemcu,6,GPIO6,6,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+esp8266-nodemcu,7,GPIO7,7,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+esp8266-nodemcu,8,GPIO8,8,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+esp8266-nodemcu,11,GPIO11,11,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+esp8266-nodemcu,9,GPIO9,9,false,false,false,false,false,,,,"SD2/SD3: connected to the flash. Usable only on modules flashed in DIO mode, and unreliable. Treat as unavailable.",false,false,,
+esp8266-nodemcu,10,GPIO10,10,false,false,false,false,false,,,,"SD2/SD3: connected to the flash. Usable only on modules flashed in DIO mode, and unreliable. Treat as unavailable.",false,false,,
+esp8266-nodemcu,17,A0 (ADC),A0,true,false,false,false,false,ADC0,,,,false,false,,"[info] Only one 10-bit ADC input. The bare chip accepts only 0–1V; many NodeMCU boards add a divider, so check yours before applying 3.3V."
+wemos-d1-mini,16,D0 / GPIO16,16,true,true,false,true,false,,,,,false,true,,"[caution] No interrupts and no internal pull-up (only INPUT_PULLDOWN_16). The Arduino core supports software PWM on it, but the planner keeps it for simple digital signals. Used to wake from deep sleep (wire to RST)."
+wemos-d1-mini,5,D1 / GPIO5,5,true,true,true,true,true,,,,,false,false,,[info] Default I2C SCL.
+wemos-d1-mini,4,D2 / GPIO4,4,true,true,true,true,true,,,,,false,false,,[info] Default I2C SDA.
+wemos-d1-mini,0,D3 / GPIO0,0,true,true,true,true,true,,,,,true,false,,"[caution] Boot mode pin: must be HIGH at boot, LOW enters flash mode. Connected to the FLASH button and a pull-up."
+wemos-d1-mini,2,D4 / GPIO2,2,true,true,true,true,true,,,,,true,true,,[caution] Must be HIGH or unconnected at boot (internal weak pull-up). Drives the on-board LED (active LOW). Also UART1 TX: in serial bootloader mode the boot ROM outputs the UART TX signal here.
+wemos-d1-mini,14,D5 / GPIO14,14,true,true,true,true,true,,,,,false,false,,[info] Hardware SPI SCK.
+wemos-d1-mini,12,D6 / GPIO12,12,true,true,true,true,true,,,,,false,false,,[info] Hardware SPI MISO.
+wemos-d1-mini,13,D7 / GPIO13,13,true,true,true,true,true,,,,,false,false,,[info] Hardware SPI MOSI. Also UART0 CTS after Serial.swap().
+wemos-d1-mini,15,D8 / GPIO15,15,true,true,true,true,true,,,,,true,false,,[caution] Must be LOW at boot (most dev boards have an on-board pull-down). A connected device that pulls it HIGH prevents boot. Hardware SPI CS.
+wemos-d1-mini,3,RX / GPIO3,3,true,true,true,true,true,,,,,false,true,,[avoid] UART0 RX (programming and serial monitor).
+wemos-d1-mini,1,TX / GPIO1,1,true,true,true,true,true,,,,,false,true,,[avoid] UART0 TX (programming and serial monitor). Outputs boot messages.
+wemos-d1-mini,6,GPIO6,6,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+wemos-d1-mini,7,GPIO7,7,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+wemos-d1-mini,8,GPIO8,8,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+wemos-d1-mini,11,GPIO11,11,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+wemos-d1-mini,17,A0 (ADC),A0,true,false,false,false,false,ADC0,,,,false,false,,"[info] Only one 10-bit ADC input. The bare chip accepts only 0–1V; Wemos D1 mini boards add an on-board divider, so check the board documentation for the range."
+esp-12f,16,GPIO16,16,true,true,false,true,false,,,,,false,true,,[caution] No interrupts and no internal pull-up (only INPUT_PULLDOWN_16). Wire to RST to wake from deep sleep. HIGH at boot.
+esp-12f,5,GPIO5,5,true,true,true,true,true,,,,,false,false,,[info] Default I2C SCL.
+esp-12f,4,GPIO4,4,true,true,true,true,true,,,,,false,false,,[info] Default I2C SDA.
+esp-12f,0,GPIO0,0,true,true,true,true,true,,,,,true,false,,[caution] Boot mode pin: pulled up on the module. LOW at reset enters flash mode.
+esp-12f,2,GPIO2,2,true,true,true,true,true,,,,,true,true,,[caution] Must be HIGH at reset (pulled up on the module). Also UART1 TX.
+esp-12f,14,GPIO14,14,true,true,true,true,true,,,,,false,false,,[info] Hardware SPI SCK.
+esp-12f,12,GPIO12,12,true,true,true,true,true,,,,,false,false,,[info] Hardware SPI MISO.
+esp-12f,13,GPIO13,13,true,true,true,true,true,,,,,false,false,,[info] Hardware SPI MOSI. Also UART0 CTS after Serial.swap().
+esp-12f,15,GPIO15,15,true,true,true,true,true,,,,,true,false,,[caution] Must be LOW at reset (pulled down on the module): a device that pulls it HIGH prevents booting. Also hardware SPI CS.
+esp-12f,3,RX / GPIO3,3,true,true,true,true,true,,,,,false,true,,[avoid] UART0 RX (programming and serial monitor).
+esp-12f,1,TX / GPIO1,1,true,true,true,true,true,,,,,false,true,,[avoid] UART0 TX (programming and serial monitor). Outputs boot messages.
+esp-12f,6,GPIO6,6,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+esp-12f,7,GPIO7,7,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+esp-12f,8,GPIO8,8,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+esp-12f,11,GPIO11,11,false,false,false,false,false,,,,Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).,false,false,,
+esp-12f,9,GPIO9,9,false,false,false,false,false,,,,"SD2/SD3: connected to the flash. Usable only on modules flashed in DIO mode, and unreliable. Treat as unavailable.",false,false,,
+esp-12f,10,GPIO10,10,false,false,false,false,false,,,,"SD2/SD3: connected to the flash. Usable only on modules flashed in DIO mode, and unreliable. Treat as unavailable.",false,false,,
+esp-12f,17,ADC (A0),A0,true,false,false,false,false,ADC0,,,,false,false,,[info] Only one 10-bit ADC input. On the bare module it accepts 0 to 1 V (value 0 to 1024): add a divider for anything higher.
+esp-01s,0,GPIO0,0,true,true,true,true,true,,,,,true,false,,"[caution] Boot mode pin: must be HIGH at reset (the ESP-01S has a pull-up). LOW at reset enters serial flashing mode, so an external circuit must not pull it LOW. Usable as a GPIO after boot."
+esp-01s,1,TX / GPIO1,1,true,true,true,true,true,,,,,false,true,,"[avoid] UART0 TX: boot messages are printed here. Usable as a GPIO after boot, but it gives up the serial monitor."
+esp-01s,2,GPIO2,2,true,true,true,true,true,,,,,true,true,,[caution] Must be HIGH at reset. Also UART1 TX. Drives the blue LED (active LOW) on many ESP-01S boards: it lights when this pin is LOW.
+esp-01s,3,RX / GPIO3,3,true,true,true,true,true,,,,,false,true,,[avoid] UART0 RX: needed for flashing and serial input. Reusing it breaks the serial monitor.
+arduino-uno,0,D0 (RX),0,true,true,true,false,false,,,,,false,true,,[avoid] Hardware serial RX shared with the USB connection. Disconnect it when uploading sketches.
+arduino-uno,1,D1 (TX),1,true,true,true,false,false,,,,,false,true,,[avoid] Hardware serial TX shared with the USB connection. Uploads fail if something is wired here.
+arduino-uno,2,D2,2,true,true,true,false,true,,,,,false,false,,[info] External interrupt INT0.
+arduino-uno,3,D3,3,true,true,true,true,true,,,,,false,false,,[info] External interrupt INT1 and PWM (Timer2). tone() disables PWM on D3 and D11.
+arduino-uno,4,D4,4,true,true,true,false,false,,,,,false,false,,
+arduino-uno,5,D5,5,true,true,true,true,false,,,,,false,false,,[info] PWM (Timer0). Changing Timer0 breaks millis() and delay().
+arduino-uno,6,D6,6,true,true,true,true,false,,,,,false,false,,[info] PWM (Timer0). Changing Timer0 breaks millis() and delay().
+arduino-uno,7,D7,7,true,true,true,false,false,,,,,false,false,,
+arduino-uno,8,D8,8,true,true,true,false,false,,,,,false,false,,
+arduino-uno,9,D9,9,true,true,true,true,false,,,,,false,false,,[info] PWM (Timer1). The Servo library disables PWM on D9 and D10.
+arduino-uno,10,D10,10,true,true,true,true,false,,,,,false,false,,[info] Default SPI SS. PWM (Timer1). The Servo library disables PWM on D9 and D10.
+arduino-uno,11,D11,11,true,true,true,true,false,,,,,false,false,,[info] SPI MOSI and PWM (Timer2).
+arduino-uno,12,D12,12,true,true,true,false,false,,,,,false,false,,[info] SPI MISO.
+arduino-uno,13,D13,13,true,true,true,false,false,,,,,false,false,,"[info] SPI SCK. Drives the on-board LED, which can disturb signals."
+arduino-uno,14,A0,A0,true,true,true,false,false,A0,,,,false,false,,[info] Can also be used as a digital pin.
+arduino-uno,15,A1,A1,true,true,true,false,false,A1,,,,false,false,,[info] Can also be used as a digital pin.
+arduino-uno,16,A2,A2,true,true,true,false,false,A2,,,,false,false,,[info] Can also be used as a digital pin.
+arduino-uno,17,A3,A3,true,true,true,false,false,A3,,,,false,false,,[info] Can also be used as a digital pin.
+arduino-uno,18,A4,A4,true,true,true,false,false,A4,,,,false,false,,[info] I2C SDA (shared with A4).
+arduino-uno,19,A5,A5,true,true,true,false,false,A5,,,,false,false,,[info] I2C SCL (shared with A5).
+arduino-nano,0,D0 (RX),0,true,true,true,false,false,,,,,false,true,,[avoid] Hardware serial RX shared with the USB connection. Disconnect it when uploading sketches.
+arduino-nano,1,D1 (TX),1,true,true,true,false,false,,,,,false,true,,[avoid] Hardware serial TX shared with the USB connection. Uploads fail if something is wired here.
+arduino-nano,2,D2,2,true,true,true,false,true,,,,,false,false,,[info] External interrupt INT0.
+arduino-nano,3,D3,3,true,true,true,true,true,,,,,false,false,,[info] External interrupt INT1 and PWM (Timer2). tone() disables PWM on D3 and D11.
+arduino-nano,4,D4,4,true,true,true,false,false,,,,,false,false,,
+arduino-nano,5,D5,5,true,true,true,true,false,,,,,false,false,,[info] PWM (Timer0). Changing Timer0 breaks millis() and delay().
+arduino-nano,6,D6,6,true,true,true,true,false,,,,,false,false,,[info] PWM (Timer0). Changing Timer0 breaks millis() and delay().
+arduino-nano,7,D7,7,true,true,true,false,false,,,,,false,false,,
+arduino-nano,8,D8,8,true,true,true,false,false,,,,,false,false,,
+arduino-nano,9,D9,9,true,true,true,true,false,,,,,false,false,,[info] PWM (Timer1). The Servo library disables PWM on D9 and D10.
+arduino-nano,10,D10,10,true,true,true,true,false,,,,,false,false,,[info] Default SPI SS. PWM (Timer1). The Servo library disables PWM on D9 and D10.
+arduino-nano,11,D11,11,true,true,true,true,false,,,,,false,false,,[info] SPI MOSI and PWM (Timer2).
+arduino-nano,12,D12,12,true,true,true,false,false,,,,,false,false,,[info] SPI MISO.
+arduino-nano,13,D13,13,true,true,true,false,false,,,,,false,false,,"[info] SPI SCK. Drives the on-board LED, which can disturb signals."
+arduino-nano,14,A0,A0,true,true,true,false,false,A0,,,,false,false,,[info] Can also be used as a digital pin.
+arduino-nano,15,A1,A1,true,true,true,false,false,A1,,,,false,false,,[info] Can also be used as a digital pin.
+arduino-nano,16,A2,A2,true,true,true,false,false,A2,,,,false,false,,[info] Can also be used as a digital pin.
+arduino-nano,17,A3,A3,true,true,true,false,false,A3,,,,false,false,,[info] Can also be used as a digital pin.
+arduino-nano,18,A4,A4,true,true,true,false,false,A4,,,,false,false,,[info] I2C SDA (shared with A4).
+arduino-nano,19,A5,A5,true,true,true,false,false,A5,,,,false,false,,[info] I2C SCL (shared with A5).
+arduino-nano,20,A6,A6,true,false,false,false,false,A6,,,,false,false,,[info] Analog input only: cannot be used as a digital pin.
+arduino-nano,21,A7,A7,true,false,false,false,false,A7,,,,false,false,,[info] Analog input only: cannot be used as a digital pin.
+raspberry-pi-pico,0,GP0,0,true,true,true,true,true,,,,,false,false,,[info] Default UART0 TX / I2C0 SDA / SPI0 RX.
+raspberry-pi-pico,1,GP1,1,true,true,true,true,true,,,,,false,false,,[info] Default UART0 RX / I2C0 SCL.
+raspberry-pi-pico,2,GP2,2,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,3,GP3,3,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,4,GP4,4,true,true,true,true,true,,,,,false,false,,[info] Default I2C0 SDA (arduino-pico).
+raspberry-pi-pico,5,GP5,5,true,true,true,true,true,,,,,false,false,,[info] Default I2C0 SCL (arduino-pico).
+raspberry-pi-pico,6,GP6,6,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,7,GP7,7,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,8,GP8,8,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,9,GP9,9,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,10,GP10,10,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,11,GP11,11,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,12,GP12,12,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,13,GP13,13,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,14,GP14,14,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,15,GP15,15,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,16,GP16,16,true,true,true,true,true,,,,,false,false,,[info] Default SPI0 MISO.
+raspberry-pi-pico,17,GP17,17,true,true,true,true,true,,,,,false,false,,[info] Default SPI0 CS.
+raspberry-pi-pico,18,GP18,18,true,true,true,true,true,,,,,false,false,,[info] Default SPI0 SCK.
+raspberry-pi-pico,19,GP19,19,true,true,true,true,true,,,,,false,false,,[info] Default SPI0 MOSI.
+raspberry-pi-pico,20,GP20,20,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,21,GP21,21,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,22,GP22,22,true,true,true,true,true,,,,,false,false,,
+raspberry-pi-pico,23,GPIO23,23,false,false,false,false,false,,,,Internal: controls the on-board power supply mode (SMPS). Not on the header.,false,false,,
+raspberry-pi-pico,24,GPIO24,24,false,false,false,false,false,,,,Internal: VBUS detect. Not on the header.,false,false,,
+raspberry-pi-pico,25,GP25 (LED),25,false,false,false,false,false,,,,Drives the on-board LED and is not on the header (Pico W: used by the Wi-Fi chip).,false,false,,
+raspberry-pi-pico,26,GP26 / ADC0,26,true,true,true,true,true,ADC0,,,,false,false,,[info] ADC input channel 0. Also I2C1 SDA.
+raspberry-pi-pico,27,GP27 / ADC1,27,true,true,true,true,true,ADC1,,,,false,false,,[info] ADC input channel 1. Also I2C1 SCL.
+raspberry-pi-pico,28,GP28 / ADC2,28,true,true,true,true,true,ADC2,,,,false,false,,[info] ADC input channel 2.
+raspberry-pi-4-5,0,GPIO0,0,false,false,false,false,false,,,,ID_SD: reserved for the HAT identification EEPROM (I2C0). Do not use.,false,false,,
+raspberry-pi-4-5,1,GPIO1,1,false,false,false,false,false,,,,ID_SC: reserved for the HAT identification EEPROM (I2C0). Do not use.,false,false,,
+raspberry-pi-4-5,2,GPIO2,2,true,true,false,false,true,,,,,false,false,,[info] I2C1 SDA with a fixed 1.8k pull-up to 3.3V.
+raspberry-pi-4-5,3,GPIO3,3,true,true,false,false,true,,,,,false,false,,[info] I2C1 SCL with a fixed 1.8k pull-up to 3.3V.
+raspberry-pi-4-5,4,GPIO4,4,true,true,true,false,true,,,,,false,false,,[info] Default 1-Wire (w1-gpio) pin for DS18B20 sensors; add a 4.7k pull-up.
+raspberry-pi-4-5,5,GPIO5,5,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,6,GPIO6,6,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,7,GPIO7,7,true,true,true,false,true,,,,,false,false,,[info] SPI0 CE1.
+raspberry-pi-4-5,8,GPIO8,8,true,true,true,false,true,,,,,false,false,,[info] SPI0 CE0.
+raspberry-pi-4-5,9,GPIO9,9,true,true,true,false,true,,,,,false,false,,[info] SPI0 MISO.
+raspberry-pi-4-5,10,GPIO10,10,true,true,true,false,true,,,,,false,false,,[info] SPI0 MOSI.
+raspberry-pi-4-5,11,GPIO11,11,true,true,true,false,true,,,,,false,false,,[info] SPI0 SCLK.
+raspberry-pi-4-5,12,GPIO12,12,true,true,true,true,true,,,,,false,false,,[info] Hardware PWM (ALT0). On Pi 5 this is channel 0; on older models the same channel is on GPIO18.
+raspberry-pi-4-5,13,GPIO13,13,true,true,true,true,true,,,,,false,false,,[info] Hardware PWM (ALT0). On Pi 5 this is channel 1; on older models the same channel is on GPIO19.
+raspberry-pi-4-5,14,GPIO14,14,true,true,true,false,true,,,,,false,false,,[caution] UART0 TX: used by the serial console by default. Disable the console in raspi-config before using it.
+raspberry-pi-4-5,15,GPIO15,15,true,true,true,false,true,,,,,false,false,,[caution] UART0 RX: used by the serial console by default. Disable the console in raspi-config before using it.
+raspberry-pi-4-5,16,GPIO16,16,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,17,GPIO17,17,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,18,GPIO18,18,true,true,true,true,true,,,,,false,false,,[info] Hardware PWM0 (ALT5) and PCM CLK (shared with I2S audio). Also used by many WS2812 libraries.
+raspberry-pi-4-5,19,GPIO19,19,true,true,true,true,true,,,,,false,false,,[info] Hardware PWM1 (ALT5) and PCM FS (shared with I2S audio).
+raspberry-pi-4-5,20,GPIO20,20,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,21,GPIO21,21,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,22,GPIO22,22,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,23,GPIO23,23,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,24,GPIO24,24,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,25,GPIO25,25,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,26,GPIO26,26,true,true,true,false,true,,,,,false,false,,
+raspberry-pi-4-5,27,GPIO27,27,true,true,true,false,true,,,,,false,false,,

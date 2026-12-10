@@ -1,0 +1,527 @@
+{
+  "slug": "seeed-xiao-esp32-c6",
+  "name": "Seeed Studio XIAO ESP32-C6",
+  "short_name": "XIAO C6",
+  "family": "esp32",
+  "mcu": "ESP32-C6 (RISC-V, Wi-Fi 6, Thread/Zigbee)",
+  "logic_voltage": 3.3,
+  "wifi": true,
+  "bluetooth": true,
+  "adc_bits": 12,
+  "adc_max_voltage": 3.3,
+  "max_3v3_ma": 500,
+  "max_5v_ma": 500,
+  "onboard_led": {
+    "gpio": 15,
+    "active_low": true
+  },
+  "default_buses": {
+    "i2c": [
+      {
+        "name": "I2C0 (Wire)",
+        "pins": {
+          "sda": [
+            22
+          ],
+          "scl": [
+            23
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "spi": [
+      {
+        "name": "SPI2",
+        "pins": {
+          "sck": [
+            19
+          ],
+          "miso": [
+            20
+          ],
+          "mosi": [
+            18
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "uart": [
+      {
+        "name": "UART1 (Serial1)",
+        "pins": {
+          "rx": [
+            17
+          ],
+          "tx": [
+            16
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "i2s": [
+      {
+        "name": "I2S0",
+        "pins": {
+          "bclk": [
+            0
+          ],
+          "ws": [
+            1
+          ],
+          "data": [
+            21
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ]
+  },
+  "pins": [
+    {
+      "gpio": 0,
+      "label": "D0 / GPIO0",
+      "code": "0",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH0",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC, low-power GPIO (D0)."
+        }
+      ]
+    },
+    {
+      "gpio": 1,
+      "label": "D1 / GPIO1",
+      "code": "1",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH1",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC, low-power GPIO (D1)."
+        }
+      ]
+    },
+    {
+      "gpio": 2,
+      "label": "D2 / GPIO2",
+      "code": "2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH2",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC, low-power GPIO (D2)."
+        }
+      ]
+    },
+    {
+      "gpio": 21,
+      "label": "D3 / GPIO21",
+      "code": "21",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Also SDIO data 1 (D3)."
+        }
+      ]
+    },
+    {
+      "gpio": 22,
+      "label": "D4 / GPIO22",
+      "code": "22",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SDA (D4)."
+        }
+      ]
+    },
+    {
+      "gpio": 23,
+      "label": "D5 / GPIO23",
+      "code": "23",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SCL (D5)."
+        }
+      ]
+    },
+    {
+      "gpio": 16,
+      "label": "D6 / GPIO16",
+      "code": "16",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "UART TX (D6)."
+        }
+      ]
+    },
+    {
+      "gpio": 17,
+      "label": "D7 / GPIO17",
+      "code": "17",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "UART RX (D7)."
+        }
+      ]
+    },
+    {
+      "gpio": 19,
+      "label": "D8 / GPIO19",
+      "code": "19",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI SCK (D8)."
+        }
+      ]
+    },
+    {
+      "gpio": 20,
+      "label": "D9 / GPIO20",
+      "code": "20",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI MISO (D9)."
+        }
+      ]
+    },
+    {
+      "gpio": 18,
+      "label": "D10 / GPIO18",
+      "code": "18",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI MOSI (D10)."
+        }
+      ]
+    },
+    {
+      "gpio": 7,
+      "label": "MTDO / GPIO7",
+      "code": "7",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "LP I2C SCL (low-power core)."
+        }
+      ]
+    },
+    {
+      "gpio": 5,
+      "label": "MTDI / GPIO5",
+      "code": "5",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH5",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (MTDI, floating by default): only selects the SDIO sampling edge, no effect on normal boot."
+        }
+      ]
+    },
+    {
+      "gpio": 6,
+      "label": "MTCK / GPIO6",
+      "code": "6",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH6",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "LP I2C SDA (low-power core)."
+        }
+      ]
+    },
+    {
+      "gpio": 4,
+      "label": "MTMS / GPIO4",
+      "code": "4",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH4",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (MTMS, floating by default): only selects the SDIO sampling edge, no effect on normal boot."
+        }
+      ]
+    },
+    {
+      "gpio": 3,
+      "label": "GPIO3",
+      "code": "3",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "RF switch power. Must be driven LOW to enable the antenna switch (the built-in ceramic antenna is selected by default).",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 14,
+      "label": "GPIO14",
+      "code": "14",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "RF switch port select: LOW = built-in ceramic antenna, HIGH = external U.FL antenna.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 15,
+      "label": "GPIO15",
+      "code": "15",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Drives the orange user LED (active LOW). Not broken out.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 9,
+      "label": "GPIO9",
+      "code": "9",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "BOOT button (strapping pin), not broken out on a pad.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    }
+  ],
+  "sources": [
+    {
+      "label": "Seeed Studio wiki: Getting started with XIAO ESP32-C6 (pin map, RF switch)",
+      "url": "https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/",
+      "kind": "vendor"
+    },
+    {
+      "label": "arduino-esp32 variant XIAO_ESP32C6 (default pins)",
+      "url": "https://github.com/espressif/arduino-esp32/blob/master/variants/XIAO_ESP32C6/pins_arduino.h",
+      "kind": "vendor"
+    },
+    {
+      "label": "Espressif ESP32-C6 Series Datasheet",
+      "url": "https://documentation.espressif.com/esp32-c6_datasheet_en.pdf",
+      "kind": "vendor"
+    }
+  ],
+  "source_quality": "vendor-sourced"
+}

@@ -1,0 +1,772 @@
+{
+  "slug": "raspberry-pi-pico",
+  "name": "Raspberry Pi Pico (RP2040)",
+  "short_name": "Pi Pico",
+  "family": "rp2040",
+  "mcu": "RP2040 (dual Cortex-M0+)",
+  "logic_voltage": 3.3,
+  "wifi": false,
+  "bluetooth": false,
+  "adc_bits": 12,
+  "adc_max_voltage": 3.3,
+  "max_3v3_ma": 300,
+  "max_5v_ma": 500,
+  "onboard_led": {
+    "gpio": 25,
+    "active_low": false
+  },
+  "default_buses": {
+    "i2c": [
+      {
+        "name": "I2C0",
+        "pins": {
+          "sda": [
+            4,
+            0,
+            8,
+            12,
+            16,
+            20,
+            28
+          ],
+          "scl": [
+            5,
+            1,
+            9,
+            13,
+            17,
+            21
+          ]
+        },
+        "routable": false,
+        "discouraged": false,
+        "note": null
+      },
+      {
+        "name": "I2C1",
+        "pins": {
+          "sda": [
+            6,
+            2,
+            10,
+            14,
+            18,
+            22,
+            26
+          ],
+          "scl": [
+            7,
+            3,
+            11,
+            15,
+            19,
+            27
+          ]
+        },
+        "routable": false,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "spi": [
+      {
+        "name": "SPI0",
+        "pins": {
+          "sck": [
+            18,
+            2,
+            6,
+            22
+          ],
+          "miso": [
+            16,
+            0,
+            4,
+            20
+          ],
+          "mosi": [
+            19,
+            3,
+            7
+          ]
+        },
+        "routable": false,
+        "discouraged": false,
+        "note": null
+      },
+      {
+        "name": "SPI1",
+        "pins": {
+          "sck": [
+            10,
+            14,
+            26
+          ],
+          "miso": [
+            12,
+            8,
+            28
+          ],
+          "mosi": [
+            11,
+            15,
+            27
+          ]
+        },
+        "routable": false,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "uart": [
+      {
+        "name": "UART1",
+        "pins": {
+          "tx": [
+            8,
+            4,
+            20
+          ],
+          "rx": [
+            9,
+            5,
+            21
+          ]
+        },
+        "routable": false,
+        "discouraged": false,
+        "note": null
+      },
+      {
+        "name": "UART0",
+        "pins": {
+          "tx": [
+            0,
+            12,
+            16,
+            28
+          ],
+          "rx": [
+            1,
+            13,
+            17
+          ]
+        },
+        "routable": false,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "i2s": [
+      {
+        "name": "I2S (PIO)",
+        "pins": {
+          "bclk": [
+            10
+          ],
+          "ws": [
+            11
+          ],
+          "data": [
+            9
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": "Implemented with PIO; BCLK and WS must be consecutive pins."
+      }
+    ]
+  },
+  "pins": [
+    {
+      "gpio": 0,
+      "label": "GP0",
+      "code": "0",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default UART0 TX / I2C0 SDA / SPI0 RX."
+        }
+      ]
+    },
+    {
+      "gpio": 1,
+      "label": "GP1",
+      "code": "1",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default UART0 RX / I2C0 SCL."
+        }
+      ]
+    },
+    {
+      "gpio": 2,
+      "label": "GP2",
+      "code": "2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 3,
+      "label": "GP3",
+      "code": "3",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 4,
+      "label": "GP4",
+      "code": "4",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C0 SDA (arduino-pico)."
+        }
+      ]
+    },
+    {
+      "gpio": 5,
+      "label": "GP5",
+      "code": "5",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C0 SCL (arduino-pico)."
+        }
+      ]
+    },
+    {
+      "gpio": 6,
+      "label": "GP6",
+      "code": "6",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 7,
+      "label": "GP7",
+      "code": "7",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 8,
+      "label": "GP8",
+      "code": "8",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 9,
+      "label": "GP9",
+      "code": "9",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 10,
+      "label": "GP10",
+      "code": "10",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 11,
+      "label": "GP11",
+      "code": "11",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 12,
+      "label": "GP12",
+      "code": "12",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 13,
+      "label": "GP13",
+      "code": "13",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 14,
+      "label": "GP14",
+      "code": "14",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 15,
+      "label": "GP15",
+      "code": "15",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 16,
+      "label": "GP16",
+      "code": "16",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI0 MISO."
+        }
+      ]
+    },
+    {
+      "gpio": 17,
+      "label": "GP17",
+      "code": "17",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI0 CS."
+        }
+      ]
+    },
+    {
+      "gpio": 18,
+      "label": "GP18",
+      "code": "18",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI0 SCK."
+        }
+      ]
+    },
+    {
+      "gpio": 19,
+      "label": "GP19",
+      "code": "19",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI0 MOSI."
+        }
+      ]
+    },
+    {
+      "gpio": 20,
+      "label": "GP20",
+      "code": "20",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 21,
+      "label": "GP21",
+      "code": "21",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 22,
+      "label": "GP22",
+      "code": "22",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 23,
+      "label": "GPIO23",
+      "code": "23",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Internal: controls the on-board power supply mode (SMPS). Not on the header.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 24,
+      "label": "GPIO24",
+      "code": "24",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Internal: VBUS detect. Not on the header.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 25,
+      "label": "GP25 (LED)",
+      "code": "25",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Drives the on-board LED and is not on the header (Pico W: used by the Wi-Fi chip).",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 26,
+      "label": "GP26 / ADC0",
+      "code": "26",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC0",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC input channel 0. Also I2C1 SDA."
+        }
+      ]
+    },
+    {
+      "gpio": 27,
+      "label": "GP27 / ADC1",
+      "code": "27",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC input channel 1. Also I2C1 SCL."
+        }
+      ]
+    },
+    {
+      "gpio": 28,
+      "label": "GP28 / ADC2",
+      "code": "28",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC input channel 2."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Raspberry Pi Pico datasheet",
+      "url": "https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf",
+      "kind": "vendor"
+    },
+    {
+      "label": "RP2040 datasheet (GPIO function table)",
+      "url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+      "kind": "vendor"
+    }
+  ],
+  "source_quality": "vendor-sourced"
+}

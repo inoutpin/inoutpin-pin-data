@@ -1,0 +1,879 @@
+{
+  "slug": "esp32-devkit-v1",
+  "name": "ESP32 DevKit V1 (ESP32-WROOM-32)",
+  "short_name": "ESP32 DevKit",
+  "family": "esp32",
+  "mcu": "ESP32 (Xtensa LX6 dual core)",
+  "logic_voltage": 3.3,
+  "wifi": true,
+  "bluetooth": true,
+  "adc_bits": 12,
+  "adc_max_voltage": 3.3,
+  "max_3v3_ma": 500,
+  "max_5v_ma": 500,
+  "onboard_led": {
+    "gpio": 2,
+    "active_low": false
+  },
+  "default_buses": {
+    "i2c": [
+      {
+        "name": "I2C0 (Wire)",
+        "pins": {
+          "sda": [
+            21
+          ],
+          "scl": [
+            22
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      },
+      {
+        "name": "I2C1 (Wire1)",
+        "pins": {
+          "sda": [
+            33
+          ],
+          "scl": [
+            32
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "spi": [
+      {
+        "name": "VSPI",
+        "pins": {
+          "sck": [
+            18
+          ],
+          "miso": [
+            19
+          ],
+          "mosi": [
+            23
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "uart": [
+      {
+        "name": "UART2 (Serial2)",
+        "pins": {
+          "rx": [
+            16
+          ],
+          "tx": [
+            17
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      },
+      {
+        "name": "UART1 (Serial1)",
+        "pins": {
+          "rx": [
+            26
+          ],
+          "tx": [
+            27
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "i2s": [
+      {
+        "name": "I2S0",
+        "pins": {
+          "bclk": [
+            26
+          ],
+          "ws": [
+            25
+          ],
+          "data": [
+            22
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      },
+      {
+        "name": "I2S1",
+        "pins": {
+          "bclk": [
+            27
+          ],
+          "ws": [
+            32
+          ],
+          "data": [
+            13
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ]
+  },
+  "pins": [
+    {
+      "gpio": 0,
+      "label": "GPIO0",
+      "code": "0",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH1",
+      "dac": null,
+      "touch": "T1",
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": "up",
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (default pull-up): LOW at reset enters download mode. Usually wired to the BOOT button. Some pinout tables report a signal on this pin at boot; Espressif does not document it."
+        },
+        {
+          "level": "info",
+          "text": "ADC2 channels cannot be read while Wi-Fi is active."
+        }
+      ]
+    },
+    {
+      "gpio": 1,
+      "label": "TX0 / GPIO1",
+      "code": "1",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": "up",
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "UART0 TX: used for flashing and serial logs. Prints boot messages: it is the UART0 TX pin, so it idles HIGH."
+        }
+      ]
+    },
+    {
+      "gpio": 2,
+      "label": "GPIO2",
+      "code": "2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH2",
+      "dac": null,
+      "touch": "T2",
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": "down",
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (default pull-down): must be LOW or floating for download mode. Drives the on-board LED on most dev boards."
+        },
+        {
+          "level": "info",
+          "text": "ADC2 channels cannot be read while Wi-Fi is active."
+        }
+      ]
+    },
+    {
+      "gpio": 3,
+      "label": "RX0 / GPIO3",
+      "code": "3",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": "up",
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "UART0 RX: used for flashing and serial input. Internal pull-up after reset."
+        }
+      ]
+    },
+    {
+      "gpio": 4,
+      "label": "GPIO4",
+      "code": "4",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH0",
+      "dac": null,
+      "touch": "T0",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": "down",
+      "notes": [
+        {
+          "level": "info",
+          "text": "Internal pull-down after reset (datasheet): an active-LOW relay module may read it as LOW."
+        },
+        {
+          "level": "info",
+          "text": "ADC2 channels cannot be read while Wi-Fi is active."
+        }
+      ]
+    },
+    {
+      "gpio": 5,
+      "label": "GPIO5",
+      "code": "5",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": "up",
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (default pull-up, SDIO slave timing). Some pinout tables report a signal at boot; Espressif does not document it. Default VSPI chip-select."
+        }
+      ]
+    },
+    {
+      "gpio": 6,
+      "label": "GPIO6",
+      "code": "6",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 7,
+      "label": "GPIO7",
+      "code": "7",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 8,
+      "label": "GPIO8",
+      "code": "8",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 9,
+      "label": "GPIO9",
+      "code": "9",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 10,
+      "label": "GPIO10",
+      "code": "10",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 11,
+      "label": "GPIO11",
+      "code": "11",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Wired to the module's SPI flash (GPIO6–11). Not available on any ESP32 dev board.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 12,
+      "label": "GPIO12",
+      "code": "12",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH5",
+      "dac": null,
+      "touch": "T5",
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": "down",
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "Strapping pin (MTDI, default pull-down) selects the flash voltage: HIGH at reset selects 1.8V. On modules with 3.3V flash the ESP32 can then fail to boot and loop. Also a JTAG pin."
+        },
+        {
+          "level": "info",
+          "text": "ADC2 channels cannot be read while Wi-Fi is active."
+        }
+      ]
+    },
+    {
+      "gpio": 13,
+      "label": "GPIO13",
+      "code": "13",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH4",
+      "dac": null,
+      "touch": "T4",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": "down",
+      "notes": [
+        {
+          "level": "info",
+          "text": "Internal pull-down after reset (datasheet): an active-LOW relay module may read it as LOW."
+        },
+        {
+          "level": "info",
+          "text": "ADC2 channels cannot be read while Wi-Fi is active."
+        }
+      ]
+    },
+    {
+      "gpio": 14,
+      "label": "GPIO14",
+      "code": "14",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH6",
+      "dac": null,
+      "touch": "T6",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": "up",
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Some pinout tables report a signal on this pin at boot; Espressif does not document it. Keep relays and motors off it as a precaution."
+        },
+        {
+          "level": "info",
+          "text": "ADC2 channels cannot be read while Wi-Fi is active."
+        }
+      ]
+    },
+    {
+      "gpio": 15,
+      "label": "GPIO15",
+      "code": "15",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH3",
+      "dac": null,
+      "touch": "T3",
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": "up",
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (MTDO, default pull-up): LOW at boot silences the boot log. Some pinout tables report a signal at boot; Espressif does not document it."
+        },
+        {
+          "level": "info",
+          "text": "ADC2 channels cannot be read while Wi-Fi is active."
+        }
+      ]
+    },
+    {
+      "gpio": 16,
+      "label": "GPIO16",
+      "code": "16",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default UART2 RX. Used by PSRAM on ESP32-WROVER modules (not free there)."
+        }
+      ]
+    },
+    {
+      "gpio": 17,
+      "label": "GPIO17",
+      "code": "17",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default UART2 TX. Used by PSRAM on ESP32-WROVER modules (not free there)."
+        }
+      ]
+    },
+    {
+      "gpio": 18,
+      "label": "GPIO18",
+      "code": "18",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default VSPI SCK."
+        }
+      ]
+    },
+    {
+      "gpio": 19,
+      "label": "GPIO19",
+      "code": "19",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default VSPI MISO."
+        }
+      ]
+    },
+    {
+      "gpio": 21,
+      "label": "GPIO21",
+      "code": "21",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SDA."
+        }
+      ]
+    },
+    {
+      "gpio": 22,
+      "label": "GPIO22",
+      "code": "22",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SCL."
+        }
+      ]
+    },
+    {
+      "gpio": 23,
+      "label": "GPIO23",
+      "code": "23",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default VSPI MOSI."
+        }
+      ]
+    },
+    {
+      "gpio": 25,
+      "label": "GPIO25",
+      "code": "25",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH8",
+      "dac": "DAC1",
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC2 channels cannot be read while Wi-Fi is active."
+        }
+      ]
+    },
+    {
+      "gpio": 26,
+      "label": "GPIO26",
+      "code": "26",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH9",
+      "dac": "DAC2",
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC2 channels cannot be read while Wi-Fi is active."
+        }
+      ]
+    },
+    {
+      "gpio": 27,
+      "label": "GPIO27",
+      "code": "27",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH7",
+      "dac": null,
+      "touch": "T7",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC2 channels cannot be read while Wi-Fi is active."
+        }
+      ]
+    },
+    {
+      "gpio": 32,
+      "label": "GPIO32",
+      "code": "32",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH4",
+      "dac": null,
+      "touch": "T9",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 33,
+      "label": "GPIO33",
+      "code": "33",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH5",
+      "dac": null,
+      "touch": "T8",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 34,
+      "label": "GPIO34",
+      "code": "34",
+      "input": true,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": true,
+      "adc": "ADC1_CH6",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Input only. No internal pull-up/pull-down."
+        }
+      ]
+    },
+    {
+      "gpio": 35,
+      "label": "GPIO35",
+      "code": "35",
+      "input": true,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": true,
+      "adc": "ADC1_CH7",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Input only. No internal pull-up/pull-down."
+        }
+      ]
+    },
+    {
+      "gpio": 36,
+      "label": "VP / GPIO36",
+      "code": "36",
+      "input": true,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": true,
+      "adc": "ADC1_CH0",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Input only (sensor VP). No internal pull-up/pull-down. Avoid interrupts on this pin when using ADC or Wi-Fi/BT with sleep."
+        }
+      ]
+    },
+    {
+      "gpio": 39,
+      "label": "VN / GPIO39",
+      "code": "39",
+      "input": true,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": true,
+      "adc": "ADC1_CH3",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Input only (sensor VN). No internal pull-up/pull-down. Avoid interrupts on this pin when using ADC or Wi-Fi/BT with sleep."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Espressif ESP32 Series Datasheet (Boot Configurations, strapping pins)",
+      "url": "https://documentation.espressif.com/esp32_datasheet_en.pdf",
+      "kind": "vendor"
+    },
+    {
+      "label": "ESP-IDF GPIO & RTC GPIO reference (ESP32)",
+      "url": "https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/gpio.html",
+      "kind": "vendor"
+    },
+    {
+      "label": "arduino-esp32 default pins (variants/esp32)",
+      "url": "https://github.com/espressif/arduino-esp32/blob/master/variants/esp32/pins_arduino.h",
+      "kind": "vendor"
+    }
+  ],
+  "source_quality": "vendor-sourced"
+}

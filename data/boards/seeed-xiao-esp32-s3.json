@@ -1,0 +1,476 @@
+{
+  "slug": "seeed-xiao-esp32-s3",
+  "name": "Seeed Studio XIAO ESP32-S3 (and Sense)",
+  "short_name": "XIAO S3",
+  "family": "esp32",
+  "mcu": "ESP32-S3 (Xtensa LX7 dual core)",
+  "logic_voltage": 3.3,
+  "wifi": true,
+  "bluetooth": true,
+  "adc_bits": 12,
+  "adc_max_voltage": 3.3,
+  "max_3v3_ma": 500,
+  "max_5v_ma": 500,
+  "onboard_led": {
+    "gpio": 21,
+    "active_low": true
+  },
+  "default_buses": {
+    "i2c": [
+      {
+        "name": "I2C0 (Wire)",
+        "pins": {
+          "sda": [
+            5
+          ],
+          "scl": [
+            6
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "spi": [
+      {
+        "name": "SPI2 (FSPI)",
+        "pins": {
+          "sck": [
+            7
+          ],
+          "miso": [
+            8
+          ],
+          "mosi": [
+            9
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": "The Sense board's microSD slot uses these pins."
+      }
+    ],
+    "uart": [
+      {
+        "name": "UART1 (Serial1)",
+        "pins": {
+          "rx": [
+            44
+          ],
+          "tx": [
+            43
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "i2s": [
+      {
+        "name": "I2S0",
+        "pins": {
+          "bclk": [
+            1
+          ],
+          "ws": [
+            2
+          ],
+          "data": [
+            4
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ]
+  },
+  "pins": [
+    {
+      "gpio": 1,
+      "label": "D0 / GPIO1",
+      "code": "1",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH0",
+      "dac": null,
+      "touch": "T1",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 2,
+      "label": "D1 / GPIO2",
+      "code": "2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH1",
+      "dac": null,
+      "touch": "T2",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 3,
+      "label": "D2 / GPIO3",
+      "code": "3",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH2",
+      "dac": null,
+      "touch": "T3",
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (floating by default, selects the JTAG signal source): no effect on a normal boot."
+        }
+      ]
+    },
+    {
+      "gpio": 4,
+      "label": "D3 / GPIO4",
+      "code": "4",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH3",
+      "dac": null,
+      "touch": "T4",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 5,
+      "label": "D4 / GPIO5",
+      "code": "5",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH4",
+      "dac": null,
+      "touch": "T5",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SDA (D4)."
+        }
+      ]
+    },
+    {
+      "gpio": 6,
+      "label": "D5 / GPIO6",
+      "code": "6",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH5",
+      "dac": null,
+      "touch": "T6",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SCL (D5)."
+        }
+      ]
+    },
+    {
+      "gpio": 7,
+      "label": "D8 / GPIO7",
+      "code": "7",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH6",
+      "dac": null,
+      "touch": "T7",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI SCK (D8). On the Sense board the microSD slot shares the SPI pins."
+        }
+      ]
+    },
+    {
+      "gpio": 8,
+      "label": "D9 / GPIO8",
+      "code": "8",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH7",
+      "dac": null,
+      "touch": "T8",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI MISO (D9). Shared with the microSD slot on the Sense board."
+        }
+      ]
+    },
+    {
+      "gpio": 9,
+      "label": "D10 / GPIO9",
+      "code": "9",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH8",
+      "dac": null,
+      "touch": "T9",
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI MOSI (D10). Shared with the microSD slot on the Sense board."
+        }
+      ]
+    },
+    {
+      "gpio": 43,
+      "label": "D6 / GPIO43",
+      "code": "43",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "UART0 TX (D6). Free to use: USB is native, there is no USB-serial chip."
+        }
+      ]
+    },
+    {
+      "gpio": 44,
+      "label": "D7 / GPIO44",
+      "code": "44",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "UART0 RX (D7). Free to use: USB is native, there is no USB-serial chip."
+        }
+      ]
+    },
+    {
+      "gpio": 41,
+      "label": "MTDI / GPIO41",
+      "code": "41",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Back pad (JTAG MTDI). Seeed warns it does not support ADC. On the Sense board it is the microphone data line."
+        }
+      ]
+    },
+    {
+      "gpio": 42,
+      "label": "MTMS / GPIO42",
+      "code": "42",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Back pad (JTAG MTMS). Seeed warns it does not support ADC. On the Sense board it is the microphone clock."
+        }
+      ]
+    },
+    {
+      "gpio": 40,
+      "label": "MTDO / GPIO40",
+      "code": "40",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "JTAG pad on the back. On the Sense board it is the camera I2C data line: leave it alone there."
+        }
+      ]
+    },
+    {
+      "gpio": 39,
+      "label": "MTCK / GPIO39",
+      "code": "39",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "JTAG pad on the back. On the Sense board it is the camera I2C clock: leave it alone there."
+        }
+      ]
+    },
+    {
+      "gpio": 0,
+      "label": "GPIO0",
+      "code": "0",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "BOOT button (strapping pin), not broken out on a pad.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 21,
+      "label": "GPIO21",
+      "code": "21",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Drives the orange user LED (active LOW). Not broken out; on the Sense board it is also the microSD chip select.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    }
+  ],
+  "sources": [
+    {
+      "label": "Seeed Studio wiki: Getting started with XIAO ESP32-S3 / Sense (pin map, camera, microphone, SD)",
+      "url": "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/",
+      "kind": "vendor"
+    },
+    {
+      "label": "arduino-esp32 variant XIAO_ESP32S3 (default pins)",
+      "url": "https://github.com/espressif/arduino-esp32/blob/master/variants/XIAO_ESP32S3/pins_arduino.h",
+      "kind": "vendor"
+    },
+    {
+      "label": "Espressif ESP32-S3 Series Datasheet",
+      "url": "https://documentation.espressif.com/esp32-s3_datasheet_en.pdf",
+      "kind": "vendor"
+    }
+  ],
+  "source_quality": "vendor-sourced"
+}

@@ -1,0 +1,735 @@
+{
+  "slug": "esp32-c6-devkitc-1",
+  "name": "ESP32-C6-DevKitC-1",
+  "short_name": "ESP32-C6",
+  "family": "esp32",
+  "mcu": "ESP32-C6 (RISC-V, Wi-Fi 6, Thread/Zigbee)",
+  "logic_voltage": 3.3,
+  "wifi": true,
+  "bluetooth": true,
+  "adc_bits": 12,
+  "adc_max_voltage": 3.3,
+  "max_3v3_ma": 500,
+  "max_5v_ma": 500,
+  "onboard_led": {
+    "gpio": 8,
+    "active_low": false
+  },
+  "default_buses": {
+    "i2c": [
+      {
+        "name": "I2C0 (Wire)",
+        "pins": {
+          "sda": [
+            23
+          ],
+          "scl": [
+            22
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "spi": [
+      {
+        "name": "SPI2",
+        "pins": {
+          "sck": [
+            21
+          ],
+          "miso": [
+            20
+          ],
+          "mosi": [
+            19
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "uart": [
+      {
+        "name": "UART1 (Serial1)",
+        "pins": {
+          "rx": [
+            4
+          ],
+          "tx": [
+            5
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "i2s": [
+      {
+        "name": "I2S0",
+        "pins": {
+          "bclk": [
+            10
+          ],
+          "ws": [
+            11
+          ],
+          "data": [
+            22
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ]
+  },
+  "pins": [
+    {
+      "gpio": 0,
+      "label": "GPIO0",
+      "code": "0",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH0",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 1,
+      "label": "GPIO1",
+      "code": "1",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH1",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 2,
+      "label": "GPIO2",
+      "code": "2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH2",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 3,
+      "label": "GPIO3",
+      "code": "3",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH3",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 4,
+      "label": "GPIO4",
+      "code": "4",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH4",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (MTMS, floating by default): only selects the SDIO sampling edge, no effect on normal boot."
+        }
+      ]
+    },
+    {
+      "gpio": 5,
+      "label": "GPIO5",
+      "code": "5",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH5",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (MTDI, floating by default): only selects the SDIO sampling edge, no effect on normal boot."
+        }
+      ]
+    },
+    {
+      "gpio": 6,
+      "label": "GPIO6",
+      "code": "6",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH6",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "LP I2C SDA (low-power core)."
+        }
+      ]
+    },
+    {
+      "gpio": 7,
+      "label": "GPIO7",
+      "code": "7",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "LP I2C SCL (low-power core)."
+        }
+      ]
+    },
+    {
+      "gpio": 8,
+      "label": "GPIO8",
+      "code": "8",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (floating by default): must be HIGH to enter download mode; controls ROM log printing. Drives the on-board RGB LED."
+        }
+      ]
+    },
+    {
+      "gpio": 9,
+      "label": "GPIO9",
+      "code": "9",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (weak pull-up, BOOT button): LOW at reset enters download mode."
+        }
+      ]
+    },
+    {
+      "gpio": 10,
+      "label": "GPIO10",
+      "code": "10",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 11,
+      "label": "GPIO11",
+      "code": "11",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 12,
+      "label": "GPIO12",
+      "code": "12",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "USB D− (native USB-serial/JTAG)."
+        }
+      ]
+    },
+    {
+      "gpio": 13,
+      "label": "GPIO13",
+      "code": "13",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "USB D+ (native USB-serial/JTAG)."
+        }
+      ]
+    },
+    {
+      "gpio": 15,
+      "label": "GPIO15",
+      "code": "15",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (floating by default): selects the JTAG signal source, no effect on normal boot."
+        }
+      ]
+    },
+    {
+      "gpio": 16,
+      "label": "TX0 / GPIO16",
+      "code": "16",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "UART0 TX."
+        }
+      ]
+    },
+    {
+      "gpio": 17,
+      "label": "RX0 / GPIO17",
+      "code": "17",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "UART0 RX."
+        }
+      ]
+    },
+    {
+      "gpio": 18,
+      "label": "GPIO18",
+      "code": "18",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI SS."
+        }
+      ]
+    },
+    {
+      "gpio": 19,
+      "label": "GPIO19",
+      "code": "19",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI MOSI."
+        }
+      ]
+    },
+    {
+      "gpio": 20,
+      "label": "GPIO20",
+      "code": "20",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI MISO."
+        }
+      ]
+    },
+    {
+      "gpio": 21,
+      "label": "GPIO21",
+      "code": "21",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI SCK."
+        }
+      ]
+    },
+    {
+      "gpio": 22,
+      "label": "GPIO22",
+      "code": "22",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SCL in Arduino (Wire)."
+        }
+      ]
+    },
+    {
+      "gpio": 23,
+      "label": "GPIO23",
+      "code": "23",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SDA in Arduino (Wire)."
+        }
+      ]
+    },
+    {
+      "gpio": 24,
+      "label": "GPIO24",
+      "code": "24",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Used by the SPI flash (GPIO24–30). Not available.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 25,
+      "label": "GPIO25",
+      "code": "25",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Used by the SPI flash (GPIO24–30). Not available.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 26,
+      "label": "GPIO26",
+      "code": "26",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Used by the SPI flash (GPIO24–30). Not available.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 27,
+      "label": "GPIO27",
+      "code": "27",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Used by the SPI flash (GPIO24–30). Not available.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 28,
+      "label": "GPIO28",
+      "code": "28",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Used by the SPI flash (GPIO24–30). Not available.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 29,
+      "label": "GPIO29",
+      "code": "29",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Used by the SPI flash (GPIO24–30). Not available.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 30,
+      "label": "GPIO30",
+      "code": "30",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Used by the SPI flash (GPIO24–30). Not available.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    }
+  ],
+  "sources": [
+    {
+      "label": "ESP32-C6-DevKitC-1 user guide",
+      "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html",
+      "kind": "vendor"
+    },
+    {
+      "label": "Espressif ESP32-C6 Series Datasheet",
+      "url": "https://documentation.espressif.com/esp32-c6_datasheet_en.pdf",
+      "kind": "vendor"
+    },
+    {
+      "label": "arduino-esp32 default pins (variants/esp32c6)",
+      "url": "https://github.com/espressif/arduino-esp32/blob/master/variants/esp32c6/pins_arduino.h",
+      "kind": "vendor"
+    }
+  ],
+  "source_quality": "vendor-sourced"
+}

@@ -1,0 +1,359 @@
+{
+  "slug": "seeed-xiao-esp32-c3",
+  "name": "Seeed Studio XIAO ESP32-C3",
+  "short_name": "XIAO C3",
+  "family": "esp32",
+  "mcu": "ESP32-C3 (RISC-V single core)",
+  "logic_voltage": 3.3,
+  "wifi": true,
+  "bluetooth": true,
+  "adc_bits": 12,
+  "adc_max_voltage": 3.3,
+  "max_3v3_ma": 500,
+  "max_5v_ma": 500,
+  "onboard_led": null,
+  "default_buses": {
+    "i2c": [
+      {
+        "name": "I2C0 (Wire)",
+        "pins": {
+          "sda": [
+            6
+          ],
+          "scl": [
+            7
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "spi": [
+      {
+        "name": "SPI2 (FSPI)",
+        "pins": {
+          "sck": [
+            8
+          ],
+          "miso": [
+            9
+          ],
+          "mosi": [
+            10
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "uart": [
+      {
+        "name": "UART1 (Serial1)",
+        "pins": {
+          "rx": [
+            20
+          ],
+          "tx": [
+            21
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "i2s": [
+      {
+        "name": "I2S0",
+        "pins": {
+          "bclk": [
+            3
+          ],
+          "ws": [
+            4
+          ],
+          "data": [
+            5
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ]
+  },
+  "pins": [
+    {
+      "gpio": 2,
+      "label": "D0 / GPIO2",
+      "code": "2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH2",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (boot mode). Seeed lists D0 among the strapping pins that can block uploads when misused."
+        },
+        {
+          "level": "info",
+          "text": "ADC1."
+        }
+      ]
+    },
+    {
+      "gpio": 3,
+      "label": "D1 / GPIO3",
+      "code": "3",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH3",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 4,
+      "label": "D2 / GPIO4",
+      "code": "4",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH4",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI SCK."
+        }
+      ]
+    },
+    {
+      "gpio": 5,
+      "label": "D3 / GPIO5",
+      "code": "5",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH0",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC2: unusable while Wi-Fi is on. Seeed recommends D0 to D2 for reliable analog reads."
+        }
+      ]
+    },
+    {
+      "gpio": 6,
+      "label": "D4 / GPIO6",
+      "code": "6",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SDA (D4)."
+        }
+      ]
+    },
+    {
+      "gpio": 7,
+      "label": "D5 / GPIO7",
+      "code": "7",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SCL (D5)."
+        }
+      ]
+    },
+    {
+      "gpio": 21,
+      "label": "D6 / GPIO21",
+      "code": "21",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "UART0 TX (D6)."
+        }
+      ]
+    },
+    {
+      "gpio": 20,
+      "label": "D7 / GPIO20",
+      "code": "20",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "UART0 RX (D7)."
+        }
+      ]
+    },
+    {
+      "gpio": 8,
+      "label": "D8 / GPIO8",
+      "code": "8",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (boot mode and ROM log printing). Default SPI SCK (D8)."
+        }
+      ]
+    },
+    {
+      "gpio": 9,
+      "label": "D9 / GPIO9",
+      "code": "9",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin wired to the BOOT button: LOW at reset enters download mode. Default SPI MISO (D9)."
+        }
+      ]
+    },
+    {
+      "gpio": 10,
+      "label": "D10 / GPIO10",
+      "code": "10",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI MOSI (D10)."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Seeed Studio wiki: Getting started with XIAO ESP32-C3 (pin map)",
+      "url": "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/",
+      "kind": "vendor"
+    },
+    {
+      "label": "arduino-esp32 variant XIAO_ESP32C3 (default pins)",
+      "url": "https://github.com/espressif/arduino-esp32/blob/master/variants/XIAO_ESP32C3/pins_arduino.h",
+      "kind": "vendor"
+    },
+    {
+      "label": "Espressif ESP32-C3 Series Datasheet",
+      "url": "https://documentation.espressif.com/esp32-c3_datasheet_en.pdf",
+      "kind": "vendor"
+    }
+  ],
+  "source_quality": "vendor-sourced"
+}

@@ -1,0 +1,541 @@
+{
+  "slug": "arduino-uno",
+  "name": "Arduino Uno R3",
+  "short_name": "Arduino Uno",
+  "family": "arduino",
+  "mcu": "ATmega328P (8-bit AVR, 16 MHz)",
+  "logic_voltage": 5,
+  "wifi": false,
+  "bluetooth": false,
+  "adc_bits": 10,
+  "adc_max_voltage": 5,
+  "max_3v3_ma": 50,
+  "max_5v_ma": 500,
+  "onboard_led": {
+    "gpio": 13,
+    "active_low": false
+  },
+  "default_buses": {
+    "i2c": [
+      {
+        "name": "I2C (Wire)",
+        "pins": {
+          "sda": [
+            18
+          ],
+          "scl": [
+            19
+          ]
+        },
+        "routable": false,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "spi": [
+      {
+        "name": "Hardware SPI",
+        "pins": {
+          "sck": [
+            13
+          ],
+          "miso": [
+            12
+          ],
+          "mosi": [
+            11
+          ]
+        },
+        "routable": false,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "uart": [
+      {
+        "name": "SoftwareSerial",
+        "pins": {
+          "rx": [
+            8
+          ],
+          "tx": [
+            9
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      },
+      {
+        "name": "Hardware Serial",
+        "pins": {
+          "rx": [
+            0
+          ],
+          "tx": [
+            1
+          ]
+        },
+        "routable": false,
+        "discouraged": true,
+        "note": "Shared with the USB connection."
+      }
+    ],
+    "i2s": []
+  },
+  "pins": [
+    {
+      "gpio": 0,
+      "label": "D0 (RX)",
+      "code": "0",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "Hardware serial RX shared with the USB connection. Disconnect it when uploading sketches."
+        }
+      ]
+    },
+    {
+      "gpio": 1,
+      "label": "D1 (TX)",
+      "code": "1",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "Hardware serial TX shared with the USB connection. Uploads fail if something is wired here."
+        }
+      ]
+    },
+    {
+      "gpio": 2,
+      "label": "D2",
+      "code": "2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "External interrupt INT0."
+        }
+      ]
+    },
+    {
+      "gpio": 3,
+      "label": "D3",
+      "code": "3",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "External interrupt INT1 and PWM (Timer2). tone() disables PWM on D3 and D11."
+        }
+      ]
+    },
+    {
+      "gpio": 4,
+      "label": "D4",
+      "code": "4",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 5,
+      "label": "D5",
+      "code": "5",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "PWM (Timer0). Changing Timer0 breaks millis() and delay()."
+        }
+      ]
+    },
+    {
+      "gpio": 6,
+      "label": "D6",
+      "code": "6",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "PWM (Timer0). Changing Timer0 breaks millis() and delay()."
+        }
+      ]
+    },
+    {
+      "gpio": 7,
+      "label": "D7",
+      "code": "7",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 8,
+      "label": "D8",
+      "code": "8",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 9,
+      "label": "D9",
+      "code": "9",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "PWM (Timer1). The Servo library disables PWM on D9 and D10."
+        }
+      ]
+    },
+    {
+      "gpio": 10,
+      "label": "D10",
+      "code": "10",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI SS. PWM (Timer1). The Servo library disables PWM on D9 and D10."
+        }
+      ]
+    },
+    {
+      "gpio": 11,
+      "label": "D11",
+      "code": "11",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "SPI MOSI and PWM (Timer2)."
+        }
+      ]
+    },
+    {
+      "gpio": 12,
+      "label": "D12",
+      "code": "12",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "SPI MISO."
+        }
+      ]
+    },
+    {
+      "gpio": 13,
+      "label": "D13",
+      "code": "13",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "SPI SCK. Drives the on-board LED, which can disturb signals."
+        }
+      ]
+    },
+    {
+      "gpio": 14,
+      "label": "A0",
+      "code": "A0",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": "A0",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Can also be used as a digital pin."
+        }
+      ]
+    },
+    {
+      "gpio": 15,
+      "label": "A1",
+      "code": "A1",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": "A1",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Can also be used as a digital pin."
+        }
+      ]
+    },
+    {
+      "gpio": 16,
+      "label": "A2",
+      "code": "A2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": "A2",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Can also be used as a digital pin."
+        }
+      ]
+    },
+    {
+      "gpio": 17,
+      "label": "A3",
+      "code": "A3",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": "A3",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Can also be used as a digital pin."
+        }
+      ]
+    },
+    {
+      "gpio": 18,
+      "label": "A4",
+      "code": "A4",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": "A4",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "I2C SDA (shared with A4)."
+        }
+      ]
+    },
+    {
+      "gpio": 19,
+      "label": "A5",
+      "code": "A5",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": false,
+      "interrupt": false,
+      "adc": "A5",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "I2C SCL (shared with A5)."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Arduino UNO R3 datasheet",
+      "url": "https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf",
+      "kind": "vendor"
+    }
+  ],
+  "source_quality": "vendor-sourced"
+}

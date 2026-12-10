@@ -1,0 +1,166 @@
+{
+  "slug": "esp-01s",
+  "name": "ESP-01 / ESP-01S (ESP8266)",
+  "short_name": "ESP-01S",
+  "family": "esp8266",
+  "mcu": "ESP8266EX (Tensilica L106)",
+  "logic_voltage": 3.3,
+  "wifi": true,
+  "bluetooth": false,
+  "adc_bits": null,
+  "adc_max_voltage": null,
+  "max_3v3_ma": 500,
+  "max_5v_ma": 0,
+  "onboard_led": {
+    "gpio": 2,
+    "active_low": true
+  },
+  "default_buses": {
+    "i2c": [
+      {
+        "name": "I2C (Wire, software)",
+        "pins": {
+          "sda": [
+            0
+          ],
+          "scl": [
+            2
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": "The common ESP-01 choice: both pins must be HIGH at boot, which the I2C pull-ups provide."
+      }
+    ],
+    "spi": [],
+    "uart": [
+      {
+        "name": "UART0 (Serial)",
+        "pins": {
+          "rx": [
+            3
+          ],
+          "tx": [
+            1
+          ]
+        },
+        "routable": false,
+        "discouraged": true,
+        "note": "Shared with flashing and the serial monitor."
+      }
+    ],
+    "i2s": []
+  },
+  "pins": [
+    {
+      "gpio": 0,
+      "label": "GPIO0",
+      "code": "0",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Boot mode pin: must be HIGH at reset (the ESP-01S has a pull-up). LOW at reset enters serial flashing mode, so an external circuit must not pull it LOW. Usable as a GPIO after boot."
+        }
+      ]
+    },
+    {
+      "gpio": 1,
+      "label": "TX / GPIO1",
+      "code": "1",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "UART0 TX: boot messages are printed here. Usable as a GPIO after boot, but it gives up the serial monitor."
+        }
+      ]
+    },
+    {
+      "gpio": 2,
+      "label": "GPIO2",
+      "code": "2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Must be HIGH at reset. Also UART1 TX. Drives the blue LED (active LOW) on many ESP-01S boards: it lights when this pin is LOW."
+        }
+      ]
+    },
+    {
+      "gpio": 3,
+      "label": "RX / GPIO3",
+      "code": "3",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "UART0 RX: needed for flashing and serial input. Reusing it breaks the serial monitor."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ai-Thinker ESP-01/07/12 series modules user manual V1.3 (pin dimensions, pin definitions, boot modes)",
+      "url": "https://home-assistant-guide.com/wp-content/uploads/2021/04/ESP-01_ESP-07_ESP-12_Series_User_Manual_V1.3.pdf",
+      "kind": "secondary"
+    },
+    {
+      "label": "ESP-01 / ESP-01S pinout, boot pins and flashing",
+      "url": "https://esp32.co.uk/esp-01-esp-01s-pinout-gpio-boot-pins-flashing/",
+      "kind": "secondary"
+    },
+    {
+      "label": "ESP8266 Arduino core reference",
+      "url": "https://arduino-esp8266.readthedocs.io/en/latest/reference.html",
+      "kind": "core"
+    }
+  ],
+  "source_quality": "core-docs-only"
+}

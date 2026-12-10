@@ -1,0 +1,398 @@
+{
+  "slug": "esp32-c3-supermini",
+  "name": "ESP32-C3 SuperMini",
+  "short_name": "C3 SuperMini",
+  "family": "esp32",
+  "mcu": "ESP32-C3 (RISC-V single core)",
+  "logic_voltage": 3.3,
+  "wifi": true,
+  "bluetooth": true,
+  "adc_bits": 12,
+  "adc_max_voltage": 3.3,
+  "max_3v3_ma": 500,
+  "max_5v_ma": 500,
+  "onboard_led": {
+    "gpio": 8,
+    "active_low": true
+  },
+  "default_buses": {
+    "i2c": [
+      {
+        "name": "I2C0 (Wire)",
+        "pins": {
+          "sda": [
+            6
+          ],
+          "scl": [
+            7
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": "Arduino's default Wire pins are GPIO8/9 (strapping pins, LED and BOOT button). Pass your own pins to Wire.begin()."
+      }
+    ],
+    "spi": [
+      {
+        "name": "SPI2 (FSPI)",
+        "pins": {
+          "sck": [
+            4
+          ],
+          "miso": [
+            5
+          ],
+          "mosi": [
+            10
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": "Arduino's default SPI pins are SCK 4, MISO 5, MOSI 6 (SS 7); MOSI moved to GPIO10 here so it does not overlap I2C."
+      }
+    ],
+    "uart": [
+      {
+        "name": "UART1 (Serial1)",
+        "pins": {
+          "rx": [
+            3
+          ],
+          "tx": [
+            10
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "i2s": [
+      {
+        "name": "I2S0",
+        "pins": {
+          "bclk": [
+            3
+          ],
+          "ws": [
+            4
+          ],
+          "data": [
+            5
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ]
+  },
+  "pins": [
+    {
+      "gpio": 0,
+      "label": "GPIO0",
+      "code": "0",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH0",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 1,
+      "label": "GPIO1",
+      "code": "1",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH1",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 2,
+      "label": "GPIO2",
+      "code": "2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH2",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (boot mode, floating by default): avoid loads that pull it LOW at reset."
+        },
+        {
+          "level": "info",
+          "text": "ADC1."
+        }
+      ]
+    },
+    {
+      "gpio": 3,
+      "label": "GPIO3",
+      "code": "3",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH3",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 4,
+      "label": "GPIO4",
+      "code": "4",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC1_CH4",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI SCK."
+        }
+      ]
+    },
+    {
+      "gpio": 5,
+      "label": "GPIO5",
+      "code": "5",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": "ADC2_CH0",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "ADC2 is unusable while Wi-Fi is on. Default SPI MISO."
+        }
+      ]
+    },
+    {
+      "gpio": 6,
+      "label": "GPIO6",
+      "code": "6",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI MOSI."
+        }
+      ]
+    },
+    {
+      "gpio": 7,
+      "label": "GPIO7",
+      "code": "7",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default SPI SS."
+        }
+      ]
+    },
+    {
+      "gpio": 8,
+      "label": "GPIO8",
+      "code": "8",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin (boot mode and ROM log printing) that also drives the blue on-board LED (active LOW). Arduino's default I2C SDA, which clashes with the LED: prefer other pins."
+        }
+      ]
+    },
+    {
+      "gpio": 9,
+      "label": "GPIO9",
+      "code": "9",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Strapping pin wired to the BOOT button: LOW at reset enters download mode. Arduino's default I2C SCL: prefer other pins."
+        }
+      ]
+    },
+    {
+      "gpio": 10,
+      "label": "GPIO10",
+      "code": "10",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 20,
+      "label": "RX / GPIO20",
+      "code": "20",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "UART0 RX (Arduino RX)."
+        }
+      ]
+    },
+    {
+      "gpio": 21,
+      "label": "TX / GPIO21",
+      "code": "21",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "UART0 TX (Arduino TX)."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "arduino-esp32 variant nologo_esp32c3_super_mini (default pins)",
+      "url": "https://github.com/espressif/arduino-esp32/blob/master/variants/nologo_esp32c3_super_mini/pins_arduino.h",
+      "kind": "vendor"
+    },
+    {
+      "label": "Random Nerd Tutorials: ESP32-C3 Super Mini pinout and getting started",
+      "url": "https://randomnerdtutorials.com/getting-started-esp32-c3-super-mini",
+      "kind": "secondary"
+    },
+    {
+      "label": "ESPHome board notes: ESP32 C3 Super Mini (LED, BOOT, strapping pins)",
+      "url": "https://www.sudo.is/docs/esphome/boards/esp32c3supermini/",
+      "kind": "secondary"
+    },
+    {
+      "label": "Espressif ESP32-C3 Series Datasheet",
+      "url": "https://documentation.espressif.com/esp32-c3_datasheet_en.pdf",
+      "kind": "vendor"
+    }
+  ],
+  "source_quality": "vendor-sourced"
+}

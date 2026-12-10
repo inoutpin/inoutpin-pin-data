@@ -1,0 +1,471 @@
+{
+  "slug": "esp8266-nodemcu",
+  "name": "ESP8266 NodeMCU v1.0 (ESP-12E)",
+  "short_name": "NodeMCU ESP8266",
+  "family": "esp8266",
+  "mcu": "ESP8266EX (Tensilica L106)",
+  "logic_voltage": 3.3,
+  "wifi": true,
+  "bluetooth": false,
+  "adc_bits": 10,
+  "adc_max_voltage": 3.3,
+  "max_3v3_ma": 300,
+  "max_5v_ma": 500,
+  "onboard_led": {
+    "gpio": 2,
+    "active_low": true
+  },
+  "default_buses": {
+    "i2c": [
+      {
+        "name": "I2C (Wire, software)",
+        "pins": {
+          "sda": [
+            4
+          ],
+          "scl": [
+            5
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "spi": [
+      {
+        "name": "Hardware SPI",
+        "pins": {
+          "sck": [
+            14
+          ],
+          "miso": [
+            12
+          ],
+          "mosi": [
+            13
+          ]
+        },
+        "routable": false,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "uart": [
+      {
+        "name": "SoftwareSerial",
+        "pins": {
+          "rx": [
+            12
+          ],
+          "tx": [
+            14
+          ]
+        },
+        "routable": true,
+        "discouraged": false,
+        "note": null
+      }
+    ],
+    "i2s": []
+  },
+  "pins": [
+    {
+      "gpio": 16,
+      "label": "D0 / GPIO16",
+      "code": "16",
+      "input": true,
+      "output": true,
+      "pullup": false,
+      "pwm": true,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "No interrupts and no internal pull-up (only INPUT_PULLDOWN_16). The Arduino core supports software PWM on it, but the planner keeps it for simple digital signals. Used to wake from deep sleep (wire to RST)."
+        }
+      ]
+    },
+    {
+      "gpio": 5,
+      "label": "D1 / GPIO5",
+      "code": "5",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SCL."
+        }
+      ]
+    },
+    {
+      "gpio": 4,
+      "label": "D2 / GPIO4",
+      "code": "4",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Default I2C SDA."
+        }
+      ]
+    },
+    {
+      "gpio": 0,
+      "label": "D3 / GPIO0",
+      "code": "0",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Boot mode pin: must be HIGH at boot, LOW enters flash mode. Connected to the FLASH button and a pull-up."
+        }
+      ]
+    },
+    {
+      "gpio": 2,
+      "label": "D4 / GPIO2",
+      "code": "2",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Must be HIGH or unconnected at boot (internal weak pull-up). Drives the on-board LED (active LOW). Also UART1 TX: in serial bootloader mode the boot ROM outputs the UART TX signal here."
+        }
+      ]
+    },
+    {
+      "gpio": 14,
+      "label": "D5 / GPIO14",
+      "code": "14",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Hardware SPI SCK."
+        }
+      ]
+    },
+    {
+      "gpio": 12,
+      "label": "D6 / GPIO12",
+      "code": "12",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Hardware SPI MISO."
+        }
+      ]
+    },
+    {
+      "gpio": 13,
+      "label": "D7 / GPIO13",
+      "code": "13",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Hardware SPI MOSI. Also UART0 CTS after Serial.swap()."
+        }
+      ]
+    },
+    {
+      "gpio": 15,
+      "label": "D8 / GPIO15",
+      "code": "15",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": true,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "caution",
+          "text": "Must be LOW at boot (most dev boards have an on-board pull-down). A connected device that pulls it HIGH prevents boot. Hardware SPI CS."
+        }
+      ]
+    },
+    {
+      "gpio": 3,
+      "label": "RX / GPIO3",
+      "code": "3",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "UART0 RX (programming and serial monitor)."
+        }
+      ]
+    },
+    {
+      "gpio": 1,
+      "label": "TX / GPIO1",
+      "code": "1",
+      "input": true,
+      "output": true,
+      "pullup": true,
+      "pwm": true,
+      "interrupt": true,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": true,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "avoid",
+          "text": "UART0 TX (programming and serial monitor). Outputs boot messages."
+        }
+      ]
+    },
+    {
+      "gpio": 6,
+      "label": "GPIO6",
+      "code": "6",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 7,
+      "label": "GPIO7",
+      "code": "7",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 8,
+      "label": "GPIO8",
+      "code": "8",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 11,
+      "label": "GPIO11",
+      "code": "11",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "Wired to the SPI flash (GPIO6–11). Not usable (GPIO9/10 only in DIO flash mode on some modules).",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 9,
+      "label": "GPIO9",
+      "code": "9",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "SD2/SD3: connected to the flash. Usable only on modules flashed in DIO mode, and unreliable. Treat as unavailable.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 10,
+      "label": "GPIO10",
+      "code": "10",
+      "input": false,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": null,
+      "dac": null,
+      "touch": null,
+      "reserved": "SD2/SD3: connected to the flash. Usable only on modules flashed in DIO mode, and unreliable. Treat as unavailable.",
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": []
+    },
+    {
+      "gpio": 17,
+      "label": "A0 (ADC)",
+      "code": "A0",
+      "input": true,
+      "output": false,
+      "pullup": false,
+      "pwm": false,
+      "interrupt": false,
+      "adc": "ADC0",
+      "dac": null,
+      "touch": null,
+      "reserved": null,
+      "strapping": false,
+      "boot_activity_reported": false,
+      "boot_pull_after_reset": null,
+      "notes": [
+        {
+          "level": "info",
+          "text": "Only one 10-bit ADC input. The bare chip accepts only 0–1V; many NodeMCU boards add a divider, so check yours before applying 3.3V."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "ESP8266 Arduino core reference (digital IO, analog input)",
+      "url": "https://arduino-esp8266.readthedocs.io/en/latest/reference.html",
+      "kind": "core"
+    },
+    {
+      "label": "Random Nerd Tutorials: ESP8266 pinout reference",
+      "url": "https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/",
+      "kind": "secondary"
+    }
+  ],
+  "source_quality": "core-docs-only"
+}
